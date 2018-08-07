@@ -1,0 +1,8 @@
+ChatManager has many commands and permissions that should help make your experience great with my plugin!
+
+**Please not that commands with the arguments [] or <> in /chatmanager help are either required or optional**
+
+* Arguments surrounded with <> are required.
+* Arguments surrounded with [] are optional.
+* Arguments such as <player> must be replaced with a players name.
+* Arguments such as <message> must be replaced with a message, the message can be as long as it needs to be.
