@@ -12,7 +12,7 @@ ChatManager has many commands and permissions that should help make your experie
 * Arguments such as <command> must be used without a "/" or the command wont be blacklisted.
 
 | Command | Permission | Description |
-| :---------- | :----- | :----- |
+| :----- | :----- | :----- |
 | ChatManager | No Permission | Main command for the plugin ChatManager that shows the author, and version of the plugin. |
 | ChatManager help | No Permission | Display the help page. |
 | ChatManager reload | ChatManager.Reload | Reloads all the configuration files. |
@@ -41,3 +41,5 @@ ChatManager has many commands and permissions that should help make your experie
 | Socialspy | ChatManager.Socialspy | Spy on players and see what they message to other players. |
 | StaffChat [message] | ChatManager.StaffChat | Send private messages to all staff on the server. |
 | Warning <message<message>> | ChatManager.Warning | Send out a warning message to everyone on the server. |
+
+#Bypass Permissions
