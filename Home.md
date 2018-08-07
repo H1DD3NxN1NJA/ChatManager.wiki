@@ -6,3 +6,4 @@ These pages should contain everything you need to use ChatManager. if you have a
 
 ## Pages
 [Commands and Permissions](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-and-Permissions)
+[Requirements](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Requirements)
