@@ -45,7 +45,8 @@ Groups:
     VIP: 
       Format: "&8[&5VIP&8] &7{displayname} &9> &7{message}"
     Moderator: 
-      Format: "&b[&6Moderator&b] &a[&b{world}&a] &b{player} &9> &e{message}"```
+      Format: "&b[&6Moderator&b] &a[&b{world}&a] &b{player} &9> &e{message}"
+```
 
 to create a new group you first need to create it in your permissions plugin.
 Lets create the group owner and add our permissions and prefix/ suffix to the group.
@@ -54,7 +55,8 @@ Lets create the group owner and add our permissions and prefix/ suffix to the gr
     permissions:
     - '*'
     options:
-      prefix: '&b[&6Owner&b] &b'```
+      prefix: '&b[&6Owner&b] &b'
+```
 
 Now to create a new format group you just need to do this...
 ```
@@ -66,7 +68,8 @@ Groups:
     Moderator: 
       Format: "&b[&6Moderator&b] &a[&b{world}&a] &b{player} &9> &e{message}"
     Owner:
-      Format: "&b[&6Owner&b] &b{player} &9>> &e{message}"```
+      Format: "&b[&6Owner&b] &b{player} &9>> &e{message}"
+```
 
 You need to first add the permissions group name in the file. `    Owner:` Make sure you add four spaces then add the name. Make sure the name is exactly whats in the permissions file, its case sensitive.
 Then you add 'Format' right under 'Owner'. `      Format:` Make sure you add six spaces. After that you create the format you want to use for the rank. Then press save, then reload the config (/ChatManager Reload) then you are done.
@@ -82,4 +85,5 @@ This is a list of all the available placeholders you can use in the chat format,
 {vault_prefix} - Shows the players prefix.
 {vault_suffix} - Shows the players suffix.
 {vault_rank} - Shows the players rank.
-You can use 1000+ other placeholders from PlaceHolderAPI!```
+You can use 1000+ other placeholders from PlaceHolderAPI!
+```
