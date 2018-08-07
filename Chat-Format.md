@@ -10,16 +10,14 @@ To use the chat format feature it has a couple requirements. It requires Vault a
 
 This area will help you set-up and configure the chat formatting feature as easy as possible.
 
+This is the main section of the config, I'm gonna try and break it down so everyone can understand it and know how to use it properly.
 ```
 Chat_Format:
 
   Enable: true
 
-  #This will only be used if the players permission group isn't on the bottom of this section.
   Default_Format: "&8[&7Default&8] &7{player} &9> &7{message}"
 
-  #Chat Formats are set depending on what permission group the player is in.
-  #If a player is in the permission group named "Default" they will have the default chat format.
   Groups:
     Default: 
       Format: "&8[&7Default&8] &7{player} &9> &7{message}"
@@ -27,3 +25,53 @@ Chat_Format:
       Format: "&8[&5VIP&8] &7{displayname} &9> &7{message}"
     Moderator: 
       Format: "&b[&6Moderator&b] &a[&b{world}&a] &b{player} &9> &e{message}"```
+
+```  Default_Format: "&8[&7Default&8] &7{player} &9> &7{message}"```
+This part is the Default_Format section, what this part of the section does is it puts players in this group if their permissions group doesn't exist in the second part of this section. 
+I'll break it down for everyone.
+So lets say you only have a few permission groups in your chat format section, Default, VIP, and Moderator, but you are placed in the owners group from your permissions plugin. What chat manager will do if put you in the Default_Group section since your group doesn't exist in the Groups section. 
+
+# Creating a New Group
+
+This is whats in your current file...
+```Groups:
+    Default: 
+      Format: "&8[&7Default&8] &7{player} &9> &7{message}"
+    VIP: 
+      Format: "&8[&5VIP&8] &7{displayname} &9> &7{message}"
+    Moderator: 
+      Format: "&b[&6Moderator&b] &a[&b{world}&a] &b{player} &9> &e{message}"```
+
+to create a new group you first need to create it in your permissions plugin.
+Lets create the group owner and add our permissions and prefix/ suffix to the group.
+```  Owner:
+    permissions:
+    - '*'
+    options:
+      prefix: '&b[&6Owner&b] &b'```
+
+Now to create a new format group you just need to do this...
+```Groups:
+    Default: 
+      Format: "&8[&7Default&8] &7{player} &9> &7{message}"
+    VIP: 
+      Format: "&8[&5VIP&8] &7{displayname} &9> &7{message}"
+    Moderator: 
+      Format: "&b[&6Moderator&b] &a[&b{world}&a] &b{player} &9> &e{message}"
+    Owner:
+      Format: "&b[&6Owner&b] &b{player} &9>> &e{message}"```
+
+You need to first add the permissions group name in the file. `    Owner:` Make sure you add four spaces then add the name. Make sure the name is exactly whats in the permissions file, its case sensitive.
+Then you add 'Format' right under 'Owner'. `      Format:` Make sure you add six spaces. After that you create the format you want to use for the rank. Then press save, then reload the config (/ChatManager Reload) then you are done.
+
+This is a list of all the available placeholders you can use in the chat format, not counting ones from PlaceholderAPI.
+```{player} - Shows the players name.
+{display_name} - Shows the players display name.
+{world} - Shows the world the player is in.
+{message} - Shows the players message.
+{ess_player_balance} - Shows the players balance (REQUIRES ESSENTIALS).
+{ess_player_nickname} - Shows the players nickname (REQUIRES ESSENTIALS).
+{vault_prefix} - Shows the players prefix.
+{vault_suffix} - Shows the players suffix.
+{vault_rank} - Shows the players rank.
+You can use 1000+ other placeholders from PlaceHolderAPI!```
