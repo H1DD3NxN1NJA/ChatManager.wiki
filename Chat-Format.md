@@ -24,7 +24,7 @@ Chat_Format:
     VIP: 
       Format: "&8[&5VIP&8] &7{displayname} &9> &7{message}"
     Moderator: 
-      Format: "&b[&6Moderator&b] &a[&b{world}&a] &b{player} &9> &e{message}"`
+      Format: "&b[&6Moderator&b] &a[&b{world}&a] &b{player} &9> &e{message}"```
 
 ```  Default_Format: "&8[&7Default&8] &7{player} &9> &7{message}" ```
 
@@ -35,7 +35,8 @@ So lets say you only have a few permission groups in your chat format section, D
 # Creating a New Group
 
 This is whats in your current file...
-```Groups:
+```
+Groups:
     Default: 
       Format: "&8[&7Default&8] &7{player} &9> &7{message}"
     VIP: 
@@ -53,7 +54,8 @@ Lets create the group owner and add our permissions and prefix/ suffix to the gr
       prefix: '&b[&6Owner&b] &b'```
 
 Now to create a new format group you just need to do this...
-```Groups:
+```
+Groups:
     Default: 
       Format: "&8[&7Default&8] &7{player} &9> &7{message}"
     VIP: 
