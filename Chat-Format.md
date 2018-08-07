@@ -36,7 +36,8 @@ So lets say you only have a few permission groups in your chat format section, D
 
 # Creating a New Group
 
-This is whats in your current file...
+If you want to create a new chat format group please follow these steps.
+This is whats currently in your config by default.
 ```
 Groups:
     Default: 
@@ -47,7 +48,7 @@ Groups:
       Format: "&b[&6Moderator&b] &a[&b{world}&a] &b{player} &9> &e{message}"
 ```
 
-to create a new group you first need to create it in your permissions plugin.
+1. To create a new group you first need to create it in your permissions plugin.
 Lets create the group owner and add our permissions and prefix/ suffix to the group (You can add the permissions and prefix/ suffix after your done setting up the chat format is you want).
 
 ```  
@@ -58,14 +59,20 @@ Lets create the group owner and add our permissions and prefix/ suffix to the gr
       prefix: '&b[&6Owner&b] &b'
 ```
 
-Now to create a new format group you just need to do is add this to the groups section to your config.
+2. Now to create a new format group you just need to do is add this to the groups section to your config.
+
 ```
     Owner:
       Format: "&b[&6Owner&b] &b{player} &9>> &e{message}"
 ```
 
-You need to first add the permissions group name in the file. `Owner:` Make sure you add four spaces then add the name. Make sure the name is exactly whats in the permissions file, its case sensitive.
-Then you add 'Format' right under 'Owner'. `Format:` (Make sure you add six spaces). After that you create the format you want to use for the rank. Then press save, then reload the config (/ChatManager Reload) then you are done.
+3. You need to first add the permissions group name in the file. `Owner:` Make sure you add four spaces then add the name. Make sure the name is exactly whats in the permissions file, its case sensitive.
+
+4. Then you add `Format:` right under `Owner:`. Make sure you add six spaces before you add "Format:".
+
+5. Then you create the format you want to use for the rank, you can add as much as you want to it, but be careful, it can make your chat look a mess. 
+
+6. Finally press save, then reload the config (/ChatManager Reload) then you're done.
 
 After all that the section should look like this.
 ```
