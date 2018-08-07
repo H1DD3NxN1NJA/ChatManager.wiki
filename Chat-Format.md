@@ -94,7 +94,10 @@ Groups:
 
 You can add/ remove as many groups as you'd like, there is no limit!
 
+## Placeholders
+
 This is a list of all the available placeholders you can use in the chat format, not counting ones from PlaceholderAPI.
+PlaceholderAPI Placeholders: [https://www.spigotmc.org/wiki/placeholderapi-placeholders/](https://www.spigotmc.org/wiki/placeholderapi-placeholders/)
 ```
 {player} - Shows the players name.
 {display_name} - Shows the players display name.
