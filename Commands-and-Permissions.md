@@ -9,7 +9,7 @@ ChatManager has many commands and permissions that should help make your experie
 * Arguments such as <player> must be replaced with a players name.
 * Arguments such as <message> must be replaced with a message, the message can be as long as it needs to be.
 * Arguments such as <word> must be without spaces to be added to the list of swear words.
-* Arguments such as <command> must be used without a '/' or the command wont be blacklisted.
+* Arguments such as <command> must be used without a "/" or the command wont be blacklisted.
 
 | Command | Permission | Description |
 | :--- | :--- | :--- |
@@ -23,5 +23,21 @@ ChatManager has many commands and permissions that should help make your experie
 | BannedCommands help | No Permission | Shows a list of commands for the banned comamnds feature. |
 | BannedCommands add <command> | ChatManager.BannedCommands.Add | Adds a commands to the list of banned commands. |
 | BannedCommands remove <command> | ChatManager.BannedCommands.Remove | Removes a command from the list of banned commands. |
-
-
+| BannedCommands list | ChatManager.BannedCommands.List | Shows a list of all the banned commands. |
+| Announcement | ChatManager.Announcement | Sends an announcement message to the entire server. |
+| Broadcast | ChatManager.Broadcast | Broadcast a message to the entire server. |
+| ClearChat | ChatManager.ClearChat | Clears chat for everyone on the server. |
+| Colors | ChatManager.Colors | Shows a list of color codes. |
+| CommandSpy | ChatManager.CommandSpy | See what commands everyone types on the server. |
+| Formats | ChatManager.Formats | Shows a list of all the format codes. |
+| Message <player> <message> | ChatManager.PrivateMessage | Sends a private message to the specified player. |
+| MuteChat | ChatManager.MuteChat | Mutes the server chat preventing players from talking in chat. |
+| MOTD | No Permission | Shows the servers message of the day. |
+| Perworldchat bypass | ChatManager.PerWorldChat.Bypass | Allow players to see what you type in chat in every world. |
+| Ping | ChatManager.Ping | Shows your current ping. |
+| Ping <player> | ChatManager.Ping.Others | Shows other players current ping. | 
+| Reply <message> | ChatManager.PrivateMessage | Quickly reply to the last player to message you. |
+| Rules | ChatManager.Rules | Shows a list of the server rules. |
+| Socialspy | ChatManager.Socialspy | Spy on players and see what they message to other players. |
+| StaffChat <message> | ChatManager.StaffChat | Send private messages to all staff on the server. |
+| Warning <message> | ChatManager.Warning | Send out a warning message to everyone on the server. |
