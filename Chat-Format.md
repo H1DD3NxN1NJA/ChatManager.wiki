@@ -1,8 +1,8 @@
 ## Sections
-* [Requirements](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Format#requirements)
-* [Understanding Chat Formatting](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Format#understanding-chat-formatting)
-* [Creating a New Group](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Format#creating-a-new-group)
-* [Placeholders](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Format#placeholders)
+* [Requirements](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Format#requirements-top)
+* [Understanding Chat Formatting](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Format#understanding-chat-formatting-top)
+* [Creating a New Group](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Format#creating-a-new-group-top)
+* [Placeholders](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Format#placeholders-top)
 
 ## Chat Format
 
