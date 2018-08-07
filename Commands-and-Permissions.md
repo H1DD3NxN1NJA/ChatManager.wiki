@@ -43,3 +43,34 @@ ChatManager has many commands and permissions that should help make your experie
 | Warning <message<message>> | ChatManager.Warning | Send out a warning message to everyone on the server. |
 
 ## Bypass Permissions
+| Permission | Description |
+| :--------: | :---------: |
+| ChatManager.Bypass.AntiSwear | Bypass the anti swear checker so players can swear in chat. |
+| ChatManager.Bypass.BannedCommands | Bypass the banned commands checker so players can use blacklisted commands.|
+| ChatManager.Bypass.Caps | Bypass the anti-caps checker so players can use caps in chat. |
+| ChatManager.Bypass.ChatRadius | Bypass the chat radius checker so you can see what everyone is saying in chat. |
+| ChatManager.Bypass.AntiBot | Bypass the anti-bot checker so you can talk in chat and use commands without moving when you join the server. |
+| ChatManager.Bypass.CommandSpy | Players with this permission cannot be spied on when they type commands. |
+| ChatManager.Bypass.Dupe.Chat | Players with this permission can repeat messages without being stopped. |
+| ChatManager.Bypass.Dupe.Commands | Players with this permission can repeat commands without being stopped. |
+| ChatManager.Bypass.Grammar | Players with this permission can talk in chat without the grammar checker messing with their messages. |
+| ChatManager.Bypass.ClearChat | Players with this permission wont get their chat cleared, and will get notified when the chat is cleared. |
+| ChatManager.Bypass.MuteChat | Players with this permission can talk in chat when the chat is muted. |
+| ChatManager.Bypass.SocialSpy | Players with this permission cant be spied on with social spy. |
+
+## Notification Permissions
+
+Players with these permissions will get notified when a player breaks a rule. 
+| Permission | Description |
+| :--------: | :---------: |
+| ChatManager.Notify.AntiAdvertising | Players with this permission will get notified in chat when a player advertises with their exact message. |
+| ChatManager.Notify.AntiSwear | Players with this permission will get notified in chat when a player swears with their exact message. |
+| ChatManager.Notify.BannedCommands | Players with this permission will get notified in chat when a executes a banned command with their exact message. |
+
+#Other Permissions
+| Permission | Description |
+| :--------: | :---------: |
+| ChatManager.Bypass.All | Players with this permission can bypass every checker this plugin has. |
+| ChatManager.Commands.All | Players with this permission can execute every command the plugin has. |
+| ChatManager.Notify.All | Players with this permission gains access to every notification permission. |
+| ChatManager.* | Player with this permission gains access to everything chat manager has to offer. |
