@@ -35,8 +35,8 @@ ChatManager has many commands and permissions that should help make your experie
 | MOTD | No Permission | Shows the servers message of the day. |
 | Perworldchat bypass | ChatManager.PerWorldChat.Bypass | Allow players to see what you type in chat in every world. |
 | Ping | ChatManager.Ping | Shows your current ping. |
-| Ping <player> | ChatManager.Ping.Others | Shows other players current ping. | 
-| Reply <message> | ChatManager.PrivateMessage | Quickly reply to the last player to message you. |
+| Ping [player] | ChatManager.Ping.Others | Shows other players current ping. | 
+| Reply <<message>> | ChatManager.PrivateMessage | Quickly reply to the last player to message you. |
 | Rules | ChatManager.Rules | Shows a list of the server rules. |
 | Socialspy | ChatManager.Socialspy | Spy on players and see what they message to other players. |
 | StaffChat [message] | ChatManager.StaffChat | Send private messages to all staff on the server. |
