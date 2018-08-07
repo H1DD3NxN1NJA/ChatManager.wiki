@@ -1,6 +1,6 @@
 ## Chat Format
 
-Chat format is a simple yet powerful per-group chat formatting feature that players will automatically be placed in their format group, depending on what permission group they are in. A default chat format is added so if the players format group doesn’t exist, they will be placed in the default format by default. 
+Chat format is a simple yet powerful per-group chat formatting feature that players will automatically be placed in their format group, depending on what permission group they are in. A default chat format is added so if the players format group doesn’t exist for their permissions group, they will be placed in the default format group automatically. 
 
 ## Requirements
 
