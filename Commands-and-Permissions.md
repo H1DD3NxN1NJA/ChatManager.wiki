@@ -10,8 +10,8 @@ ChatManager has many commands and permissions that should help make your experie
 * Arguments such as <message> must be replaced with a message, the message can be as long as it needs to be.
 
 | Command | Permission | Description |
-| --- | --- | ---|
-
+| --- | --- | --- |
+| /ChatManager | No Permission | Main command for the plugin ChatManager that shows the author, and version of the plugin. |
 
 
 
