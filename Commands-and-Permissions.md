@@ -12,6 +12,8 @@ ChatManager has many commands and permissions that should help make your experie
 | Command | Permission | Description |
 | --- | --- | --- |
 | /ChatManager | No Permission | Main command for the plugin ChatManager that shows the author, and version of the plugin. |
+| /ChatManager Help | No Permission | Display the help page. |
+| /ChatManager Reload | ChatManager.Reload | Reloads all the configuration files. |
 
 
 
