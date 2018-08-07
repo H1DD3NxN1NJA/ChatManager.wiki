@@ -5,5 +5,5 @@ Chat Manager is a brand new and very powerful chat management plugin that has al
 These pages should contain everything you need to use ChatManager. if you have any question feel free to join our [discord server](https://discord.gg/Eu4HhCy), or message me H1DD3NxN1NJA at [https://www.spigotmc.org/members/h1dd3nxn1nja.33224/](https://www.spigotmc.org/members/h1dd3nxn1nja.33224/)
 
 ## Pages
-[Commands and Permissions](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-and-Permissions)
+[Commands & Permissions](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-and-Permissions)
 [Requirements](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Requirements)
