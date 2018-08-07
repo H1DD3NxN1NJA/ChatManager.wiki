@@ -10,4 +10,20 @@ To use the chat format feature it has a couple requirements. It requires Vault a
 
 This area will help you set-up and configure the chat formatting feature as easy as possible.
 
-```hedlkjlsd sl dgnsl sdk gs```
+```
+Chat_Format:
+
+  Enable: true
+
+  #This will only be used if the players permission group isn't on the bottom of this section.
+  Default_Format: "&8[&7Default&8] &7{player} &9> &7{message}"
+
+  #Chat Formats are set depending on what permission group the player is in.
+  #If a player is in the permission group named "Default" they will have the default chat format.
+  Groups:
+    Default: 
+      Format: "&8[&7Default&8] &7{player} &9> &7{message}"
+    VIP: 
+      Format: "&8[&5VIP&8] &7{displayname} &9> &7{message}"
+    Moderator: 
+      Format: "&b[&6Moderator&b] &a[&b{world}&a] &b{player} &9> &e{message}"```
