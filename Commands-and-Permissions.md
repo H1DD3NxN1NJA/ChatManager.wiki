@@ -59,7 +59,6 @@ ChatManager has many commands and permissions that should help make your experie
 | ChatManager.Bypass.SocialSpy | Players with this permission cant be spied on with social spy. |
 
 ## Notification Permissions
- 
 | Permission | Description |
 | :--------- | :---------- |
 | ChatManager.Notify.AntiAdvertising | Players with this permission will get notified in chat when a player advertises with their exact message. |
@@ -67,7 +66,6 @@ ChatManager has many commands and permissions that should help make your experie
 | ChatManager.Notify.BannedCommands | Players with this permission will get notified in chat when a executes a banned command with their exact message. |
 
 ## Other Permissions
-
 | Permission | Description |
 | :--------- | :---------- |
 | ChatManager.Bypass.All | Players with this permission can bypass every checker this plugin has. |
