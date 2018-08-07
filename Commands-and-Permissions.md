@@ -12,7 +12,7 @@ ChatManager has many commands and permissions that should help make your experie
 * Arguments such as <command> must be used without a "/" or the command wont be blacklisted.
 
 | Command | Permission | Description |
-| :----- | :----- | :----- |
+| :---------- | :----- | :----- |
 | ChatManager | No Permission | Main command for the plugin ChatManager that shows the author, and version of the plugin. |
 | ChatManager help | No Permission | Display the help page. |
 | ChatManager reload | ChatManager.Reload | Reloads all the configuration files. |
@@ -21,8 +21,8 @@ ChatManager has many commands and permissions that should help make your experie
 | AntiSwear remove <word<word>> | ChatManager.AntiSwear.Remove | Removes a word from the list of banned words. |
 | AntiSwear list | ChatManager.AntiSwear.List | Shows a list of all the blocked swear words. |
 | BannedCommands help | No Permission | Shows a list of commands for the banned comamnds feature. |
-| BannedCommands add <command> | ChatManager.BannedCommands.Add | Adds a commands to the list of banned commands. |
-| BannedCommands remove <command> | ChatManager.BannedCommands.Remove | Removes a command from the list of banned commands. |
+| BannedCommands add <command<command>> | ChatManager.BannedCommands.Add | Adds a commands to the list of banned commands. |
+| BannedCommands remove <command<command>> | ChatManager.BannedCommands.Remove | Removes a command from the list of banned commands. |
 | BannedCommands list | ChatManager.BannedCommands.List | Shows a list of all the banned commands. |
 | Announcement <message<message>> | ChatManager.Announcement | Sends an announcement message to the entire server. |
 | Broadcast <message<message>> | ChatManager.Broadcast | Broadcast a message to the entire server. |
@@ -30,7 +30,7 @@ ChatManager has many commands and permissions that should help make your experie
 | Colors | ChatManager.Colors | Shows a list of color codes. |
 | CommandSpy | ChatManager.CommandSpy | See what commands everyone types on the server. |
 | Formats | ChatManager.Formats | Shows a list of all the format codes. |
-| Message <player> <message<message>> | ChatManager.PrivateMessage | Sends a private message to the specified player. |
+| Message <player<player>> <message<message>> | ChatManager.PrivateMessage | Sends a private message to the specified player. |
 | MuteChat | ChatManager.MuteChat | Mutes the server chat preventing players from talking in chat. |
 | MOTD | No Permission | Shows the servers message of the day. |
 | Perworldchat bypass | ChatManager.PerWorldChat.Bypass | Allow players to see what you type in chat in every world. |
