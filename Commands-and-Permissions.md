@@ -8,16 +8,20 @@ ChatManager has many commands and permissions that should help make your experie
 * Arguments surrounded with [] are optional.
 * Arguments such as <player> must be replaced with a players name.
 * Arguments such as <message> must be replaced with a message, the message can be as long as it needs to be.
+* Arguments such as <word> must be without spaces to be added to the list of swear words.
+* Arguments such as <command> must be used without a '/' or the command wont be blacklisted.
 
 | Command | Permission | Description |
 | :--- | :--- | :--- |
 | ChatManager | No Permission | Main command for the plugin ChatManager that shows the author, and version of the plugin. |
-| ChatManager Help | No Permission | Display the help page. |
-| ChatManager Reload | ChatManager.Reload | Reloads all the configuration files. |
-| AntiSwear Help | No Permission | Shows a list of commands for the anti-swear feature. |
+| ChatManager help | No Permission | Display the help page. |
+| ChatManager reload | ChatManager.Reload | Reloads all the configuration files. |
+| AntiSwear help | No Permission | Shows a list of commands for the anti-swear feature. |
 | AntiSwear add <word> | ChatManager.AntiSwear.Add | Blacklists a word so people cant type it in chat. |
-| AntiSwear Remove <word> | ChatManager.AntiSwear.Remove | Removes a word from the list of banned words. |
-| AntiSwear List | ChatManager.AntiSwear.List | Shows a list of all the blocked swear words. |
-
+| AntiSwear remove <word> | ChatManager.AntiSwear.Remove | Removes a word from the list of banned words. |
+| AntiSwear list | ChatManager.AntiSwear.List | Shows a list of all the blocked swear words. |
+| BannedCommands help | No Permission | Shows a list of commands for the banned comamnds feature. |
+| BannedCommands add <command> | ChatManager.BannedCommands.Add | Adds a commands to the list of banned commands. |
+| BannedCommands remove <command> | ChatManager.BannedCommands.Remove | Removes a command from the list of banned commands. |
 
 
