@@ -2,7 +2,7 @@
 * [Requirements](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Format#requirements)
 * [Understanding Chat Formatting](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Format#understanding-chat-formatting)
 * [Creating a New Group](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Format#creating-a-new-group)
-* [Placeholders] (https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Format#placeholders)
+* [Placeholders](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Format#placeholders)
 
 ## Chat Format
 
