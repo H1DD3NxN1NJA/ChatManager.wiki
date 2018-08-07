@@ -9,6 +9,9 @@ ChatManager has many commands and permissions that should help make your experie
 * Arguments such as <player> must be replaced with a players name.
 * Arguments such as <message> must be replaced with a message, the message can be as long as it needs to be.
 
+| Command | Permission | Description |
+| --- | --- | ---|
+
 
 
 
