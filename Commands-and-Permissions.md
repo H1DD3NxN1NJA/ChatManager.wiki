@@ -17,20 +17,20 @@ ChatManager has many commands and permissions that should help make your experie
 | ChatManager help | No Permission | Display the help page. |
 | ChatManager reload | ChatManager.Reload | Reloads all the configuration files. |
 | AntiSwear help | No Permission | Shows a list of commands for the anti-swear feature. |
-| AntiSwear add <word> | ChatManager.AntiSwear.Add | Blacklists a word so people cant type it in chat. |
-| AntiSwear remove <word> | ChatManager.AntiSwear.Remove | Removes a word from the list of banned words. |
+| AntiSwear add <word<word>> | ChatManager.AntiSwear.Add | Blacklists a word so people cant type it in chat. |
+| AntiSwear remove <word<word>> | ChatManager.AntiSwear.Remove | Removes a word from the list of banned words. |
 | AntiSwear list | ChatManager.AntiSwear.List | Shows a list of all the blocked swear words. |
 | BannedCommands help | No Permission | Shows a list of commands for the banned comamnds feature. |
 | BannedCommands add <command> | ChatManager.BannedCommands.Add | Adds a commands to the list of banned commands. |
 | BannedCommands remove <command> | ChatManager.BannedCommands.Remove | Removes a command from the list of banned commands. |
 | BannedCommands list | ChatManager.BannedCommands.List | Shows a list of all the banned commands. |
-| Announcement | ChatManager.Announcement | Sends an announcement message to the entire server. |
-| Broadcast | ChatManager.Broadcast | Broadcast a message to the entire server. |
+| Announcement <message<message>> | ChatManager.Announcement | Sends an announcement message to the entire server. |
+| Broadcast <message<message>> | ChatManager.Broadcast | Broadcast a message to the entire server. |
 | ClearChat | ChatManager.ClearChat | Clears chat for everyone on the server. |
 | Colors | ChatManager.Colors | Shows a list of color codes. |
 | CommandSpy | ChatManager.CommandSpy | See what commands everyone types on the server. |
 | Formats | ChatManager.Formats | Shows a list of all the format codes. |
-| Message <player> <message> | ChatManager.PrivateMessage | Sends a private message to the specified player. |
+| Message <player> <message<message>> | ChatManager.PrivateMessage | Sends a private message to the specified player. |
 | MuteChat | ChatManager.MuteChat | Mutes the server chat preventing players from talking in chat. |
 | MOTD | No Permission | Shows the servers message of the day. |
 | Perworldchat bypass | ChatManager.PerWorldChat.Bypass | Allow players to see what you type in chat in every world. |
@@ -40,4 +40,4 @@ ChatManager has many commands and permissions that should help make your experie
 | Rules | ChatManager.Rules | Shows a list of the server rules. |
 | Socialspy | ChatManager.Socialspy | Spy on players and see what they message to other players. |
 | StaffChat [message] | ChatManager.StaffChat | Send private messages to all staff on the server. |
-| Warning <message> | ChatManager.Warning | Send out a warning message to everyone on the server. |
+| Warning <message<message>> | ChatManager.Warning | Send out a warning message to everyone on the server. |
