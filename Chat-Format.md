@@ -4,12 +4,13 @@ Chat format is a simple yet powerful per-group chat formatting feature that play
 
 ## Sections
 [Creating a New Group](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Format#creating-a-new-group)
+[Understanding Chat Formatting](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Format#understanding-chat-formatting)
 
 ## Requirements
 
 To use the chat format feature it has a couple requirements. It requires Vault and a permissions plugin to run. The plugin needs these plugins since players are placed in their group automatically. So you need a permissions plugin to create a group, and its Vaults responsibility to do the rest. Without a permissions plugin, vault wont know what group you are in and will break the chat formatting feature. Without vault players wouldn't be placed in a format group automatically.
 
-## Chat Format Help
+## Understanding Chat Formatting
 
 This area will help you understand the chat formatting feature as simple as possible.
 
