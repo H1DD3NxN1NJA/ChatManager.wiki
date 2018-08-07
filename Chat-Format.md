@@ -24,9 +24,12 @@ Chat_Format:
     VIP: 
       Format: "&8[&5VIP&8] &7{displayname} &9> &7{message}"
     Moderator: 
-      Format: "&b[&6Moderator&b] &a[&b{world}&a] &b{player} &9> &e{message}"``````
+      Format: "&b[&6Moderator&b] &a[&b{world}&a] &b{player} &9> &e{message}"
+```
 
-```  Default_Format: "&8[&7Default&8] &7{player} &9> &7{message}" ```
+```  
+Default_Format: "&8[&7Default&8] &7{player} &9> &7{message}" 
+```
 
 This part is the Default_Format section, what this part of the section does is it puts players in this group if their permissions group doesn't exist in the second part of this section. 
 I'll break it down for everyone.
