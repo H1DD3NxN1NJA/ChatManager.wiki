@@ -24,7 +24,7 @@ Chat_Format:
     VIP: 
       Format: "&8[&5VIP&8] &7{displayname} &9> &7{message}"
     Moderator: 
-      Format: "&b[&6Moderator&b] &a[&b{world}&a] &b{player} &9> &e{message}"```
+      Format: "&b[&6Moderator&b] &a[&b{world}&a] &b{player} &9> &e{message}"`
 
 ```  Default_Format: "&8[&7Default&8] &7{player} &9> &7{message}" ```
 
