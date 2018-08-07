@@ -4,7 +4,7 @@ Chat format is a simple yet powerful per-group chat formatting feature that play
 
 ## Requirements
 
-To use the chat format feature it has a couple requirements. It requires Vault and a permissions plugin to run. The plugin needs these plugins since players are automatically placed in their format group, that cant happen by itself. So you need a permissions plugin to create a group, and its Vaults responsibility to do the rest. Without a permissions plugin, vault wont know what group you are in and will break the chat formatting feature. Without vault players wouldn't be placed in a format group automatically.
+To use the chat format feature it has a couple requirements. It requires Vault and a permissions plugin to run. The plugin needs these plugins since players are placed in their group automatically. So you need a permissions plugin to create a group, and its Vaults responsibility to do the rest. Without a permissions plugin, vault wont know what group you are in and will break the chat formatting feature. Without vault players wouldn't be placed in a format group automatically.
 
 ## Chat Format Help
 
