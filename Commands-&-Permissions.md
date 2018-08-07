@@ -1,6 +1,9 @@
-# ChatManager
+# Chat Manager
 
 ChatManager has many commands and permissions that should help make your experience great with my plugin!
+
+## Sections
+*
 
 **Please note that commands with the arguments [] or <> in /chatmanager help are either required or optional**
 
