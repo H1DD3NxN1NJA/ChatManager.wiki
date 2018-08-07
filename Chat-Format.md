@@ -2,6 +2,7 @@
 * [Requirements](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Format#requirements)
 * [Understanding Chat Formatting](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Format#understanding-chat-formatting)
 * [Creating a New Group](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Format#creating-a-new-group)
+* [Placeholders] (https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Format#placeholders)
 
 ## Chat Format
 
@@ -109,4 +110,4 @@ This is a list of all the available placeholders you can use in the chat format,
 {vault_rank} - Shows the players rank.
 You can use 1000+ other placeholders from PlaceHolderAPI!
 ```
-If you wish to use PlaceholderAPI's placeholders, you can find them [here](https://www.spigotmc.org/wiki/placeholderapi-placeholders/)
+If you wish to use PlaceholderAPI's placeholders, you can find them [here](https://www.spigotmc.org/wiki/placeholderapi-placeholders/).
