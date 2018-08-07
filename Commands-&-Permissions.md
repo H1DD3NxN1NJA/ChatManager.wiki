@@ -11,6 +11,8 @@ ChatManager has many commands and permissions that should help make your experie
 * Arguments such as <word<word>> must be without spaces to be added to the list of swear words.
 * Arguments such as <command<command>> must be used without a "/" or the command wont be blacklisted.
 
+## Commands & Permissions
+
 | Command | Permission | Description |
 | :----- | :----- | :----- |
 | ChatManager | No Permission | Main command for the plugin ChatManager that shows the author, and version of the plugin. |
