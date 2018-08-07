@@ -39,5 +39,5 @@ ChatManager has many commands and permissions that should help make your experie
 | Reply <message> | ChatManager.PrivateMessage | Quickly reply to the last player to message you. |
 | Rules | ChatManager.Rules | Shows a list of the server rules. |
 | Socialspy | ChatManager.Socialspy | Spy on players and see what they message to other players. |
-| StaffChat <message> | ChatManager.StaffChat | Send private messages to all staff on the server. |
+| StaffChat [message] | ChatManager.StaffChat | Send private messages to all staff on the server. |
 | Warning <message> | ChatManager.Warning | Send out a warning message to everyone on the server. |
