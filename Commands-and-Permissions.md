@@ -44,7 +44,7 @@ ChatManager has many commands and permissions that should help make your experie
 
 ## Bypass Permissions
 | Permission | Description |
-| :--------: | :---------: |
+| :--------- | :---------- |
 | ChatManager.Bypass.AntiSwear | Bypass the anti swear checker so players can swear in chat. |
 | ChatManager.Bypass.BannedCommands | Bypass the banned commands checker so players can use blacklisted commands.|
 | ChatManager.Bypass.Caps | Bypass the anti-caps checker so players can use caps in chat. |
@@ -62,14 +62,14 @@ ChatManager has many commands and permissions that should help make your experie
 
 Players with these permissions will get notified when a player breaks a rule. 
 | Permission | Description |
-| :--------: | :---------: |
+| :--------- | :---------- |
 | ChatManager.Notify.AntiAdvertising | Players with this permission will get notified in chat when a player advertises with their exact message. |
 | ChatManager.Notify.AntiSwear | Players with this permission will get notified in chat when a player swears with their exact message. |
 | ChatManager.Notify.BannedCommands | Players with this permission will get notified in chat when a executes a banned command with their exact message. |
 
 #Other Permissions
 | Permission | Description |
-| :--------: | :---------: |
+| :--------- | :---------- |
 | ChatManager.Bypass.All | Players with this permission can bypass every checker this plugin has. |
 | ChatManager.Commands.All | Players with this permission can execute every command the plugin has. |
 | ChatManager.Notify.All | Players with this permission gains access to every notification permission. |
