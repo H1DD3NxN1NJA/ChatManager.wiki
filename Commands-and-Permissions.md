@@ -42,4 +42,4 @@ ChatManager has many commands and permissions that should help make your experie
 | StaffChat [message] | ChatManager.StaffChat | Send private messages to all staff on the server. |
 | Warning <message<message>> | ChatManager.Warning | Send out a warning message to everyone on the server. |
 
-# Bypass Permissions
+## Bypass Permissions
