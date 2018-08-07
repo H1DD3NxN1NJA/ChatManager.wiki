@@ -67,7 +67,7 @@ Players with these permissions will get notified when a player breaks a rule.
 | ChatManager.Notify.AntiSwear | Players with this permission will get notified in chat when a player swears with their exact message. |
 | ChatManager.Notify.BannedCommands | Players with this permission will get notified in chat when a executes a banned command with their exact message. |
 
-#Other Permissions
+## Other Permissions
 | Permission | Description |
 | :--------- | :---------- |
 | ChatManager.Bypass.All | Players with this permission can bypass every checker this plugin has. |
