@@ -11,8 +11,7 @@ ChatManager has many commands and permissions that should help make your experie
 * Arguments such as <word<word>> must be without spaces to be added to the list of swear words.
 * Arguments such as <command<command>> must be used without a "/" or the command wont be blacklisted.
 
-## Commands & Permissions
-
+## Commands & Permissions [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
 | Command | Permission | Description |
 | :----- | :----- | :----- |
 | ChatManager | No Permission | Main command for the plugin ChatManager that shows the author, and version of the plugin. |
@@ -44,7 +43,7 @@ ChatManager has many commands and permissions that should help make your experie
 | StaffChat [message] | ChatManager.StaffChat | Send private messages to all staff on the server. |
 | Warning <message<message>> | ChatManager.Warning | Send out a warning message to everyone on the server. |
 
-## Bypass Permissions
+## Bypass Permissions [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
 | Permission | Description |
 | :--------- | :---------- |
 | ChatManager.Bypass.AntiSwear | Bypass the anti swear checker so players can swear in chat. |
@@ -60,14 +59,14 @@ ChatManager has many commands and permissions that should help make your experie
 | ChatManager.Bypass.MuteChat | Players with this permission can talk in chat when the chat is muted. |
 | ChatManager.Bypass.SocialSpy | Players with this permission cant be spied on with social spy. |
 
-## Notification Permissions
+## Notification Permissions [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
 | Permission | Description |
 | :--------- | :---------- |
 | ChatManager.Notify.AntiAdvertising | Players with this permission will get notified in chat when a player advertises with their exact message. |
 | ChatManager.Notify.AntiSwear | Players with this permission will get notified in chat when a player swears with their exact message. |
 | ChatManager.Notify.BannedCommands | Players with this permission will get notified in chat when a executes a banned command with their exact message. |
 
-## Other Permissions
+## Other Permissions [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
 | Permission | Description |
 | :--------- | :---------- |
 | ChatManager.Bypass.All | Players with this permission can bypass every checker this plugin has. |
