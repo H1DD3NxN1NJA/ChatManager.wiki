@@ -6,7 +6,7 @@ ChatManager has many commands and permissions that should help make your experie
 * [Information](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions#information-top)
 * [Commands & Permissions](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions#commands--permissions-top)
 * [Bypass Permissions](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions#bypass-permissions-top)
-* [Notification Permissions](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions#notification-permisssions-top)
+* [Notification Permissions](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions#notification-permissions-top)
 * [Other Permissions](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions#other-permissions-top)
 
 ## Information [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
