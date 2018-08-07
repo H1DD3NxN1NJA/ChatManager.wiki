@@ -7,7 +7,7 @@ ChatManager has many commands and permissions that should help make your experie
 * Arguments surrounded with <> are required.
 * Arguments surrounded with [] are optional.
 * Arguments such as <player<player>> must be replaced with a players name.
-* Arguments such as <message<message>> must be replaced with a message, the message can be as long as it needs to be.
+* Arguments such as <message<message>> must be replaced with a message, the message can be as long as you want it to be.
 * Arguments such as <word<word>> must be without spaces to be added to the list of swear words.
 * Arguments such as <command<command>> must be used without a "/" or the command wont be blacklisted.
 
