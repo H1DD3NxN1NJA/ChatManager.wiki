@@ -2,7 +2,7 @@
 
 The chat bot feature is a simple little thing added to help servers owners with their server. When a player asks a question in chat, and that question is in the ChatBot.yml file, the bot will respond with an answer, but it can also execute commands to the player its responding to. You can also have a required permission, so if the player doesn't have the correct permission the bot wont do anything towards that player.
 
-## Understanding Chat Bot
+## Understanding Chat Bot [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Bot)
 
 This area should help you understand the chat bot feature as simple as possible.
 
@@ -28,7 +28,7 @@ Everything in this section besides the `Players_Messages:` can either be replace
 
 I hope this helped you understand how to use the chat bot feature properly.
 
-## Creating a New Chat Bot
+## Creating a New Chat Bot [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Bot)
 
 If you want to create a new chat bot, and you are stuck on doing it, this section should help you out. The chat bot isn't to complicated at all, it shouldn't take more than five minutes to make a section, depending on how many player messages you are adding. FYI, the players messages aren't case sensitive, you can add all lowercase and if the player talks in all CAPS the bot will still be activated. 
 
@@ -75,11 +75,15 @@ You are now done with creating the OpMe chat bot. The section should now look li
 
 You can add as many Chat Bot sections as you like, there is no limit.
 
-## Placeholders
+## Placeholders [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Bot)
+
 This is a list of all the available placeholders you can use for the chat bot.
+
 ```
 {player} - Shows the players name.
 {display_name} - Shows the players display name.
 {world} - Shows the world the player is in.
+You can use 1000+ other placeholders from PlaceHolderAPI!
 ```
+
 If you wish to use PlaceholderAPI's placeholders, you can find them [here](https://www.spigotmc.org/wiki/placeholderapi-placeholders/).
