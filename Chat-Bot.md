@@ -74,3 +74,12 @@ You are now done with creating the OpMe chat bot. The section should now look li
 ```
 
 You can add as many Chat Bot sections as you like, there is no limit.
+
+## Placeholders
+This is a list of all the available placeholders you can use for the chat bot.
+```
+{player} - Shows the players name.
+{display_name} - Shows the players display name.
+{world} - Shows the world the player is in.
+```
+If you wish to use PlaceholderAPI's placeholders, you can find them [here](https://www.spigotmc.org/wiki/placeholderapi-placeholders/).
