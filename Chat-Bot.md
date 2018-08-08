@@ -8,7 +8,7 @@ This area should help you understand the chat bot feature as simple as possible.
 
 This is one of the preset sections in the ChatBot.yml file, I'm going to break it down for you so you know how to use it properly.
 
-Everything in this section besides the 'Players_Messages:' can either be replaced with '""' or '"none"' so the bot doesn't do anything you don't want it to do.
+Everything in this section besides the 'Players_Messages:' can either be replaced with `""` or `"none"` so the bot doesn't do anything you don't want it to do.
 ```
   Three:
     Players_Messages:
