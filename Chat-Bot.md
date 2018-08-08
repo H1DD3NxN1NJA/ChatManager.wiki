@@ -4,7 +4,7 @@
 * [Creating a New Chat Bot](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Bot#creating-a-new-chat-bot-top)
 * [Placeholders](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Bot#placeholders-top)
 
-## Chat Bot
+## Chat Bot [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Bot)
 
 The chat bot feature is a simple little thing added to help servers owners with their server. When a player asks a question in chat, and that question is in the ChatBot.yml file, the bot will respond with an answer, but it can also execute commands to the player its responding to. You can also have a required permission, so if the player doesn't have the correct permission the bot wont do anything towards that player.
 
