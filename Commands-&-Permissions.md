@@ -67,6 +67,16 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | ChatManager.Bypass.MuteChat | Players with this permission can talk in chat when the chat is muted. |
 | ChatManager.Bypass.SocialSpy | Players with this permission cant be spied on with social spy. |
 
+## Chat Color and Formats [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
+| Permission | Description |
+| :--------- | :---------- |
+| ChatManager.Format.Bold | Players with this permission can use bold in chat. |
+| ChatManager.Format.Color | Players with this permission can use color codes in chat. |
+| ChatManager.Format.Italic | Players with this permission can use italic in chat. |
+| ChatManager.Format.Magic | Players with this permission can use magic in chat. |
+| ChatManager.Format.Strikethrough | Players with this permission can use strikethrough in chat. |
+| ChatManager.Format.Underline | Players with this permission can use underline in chat. |
+
 ## Notification Permissions [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
 | Permission | Description |
 | :--------- | :---------- |
