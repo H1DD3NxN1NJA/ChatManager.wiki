@@ -28,7 +28,7 @@ Everything in this section besides the `Players_Messages:` can either be replace
 
 1. The name of this section is `Three:`, you can change it to whatever you want it to be. Make sure you add two spaces before adding the sections name. 
 2. The next section `Players_Messages:` is the message the player has to type in chat for the bot to activate, you can add as many messages as you like for this section. When adding `Player_Messages:` make sure you add four spaces before you add it, as well as adding the messages. 
-3. The next section to this is the `Bot_Response:`, here you add the message the bot responds with to the player that's sending the message. Make sure you add three spaces before adding the section.
+3. The next section to this is the `Bot_Response:`, here you add the message the bot responds with to the player that's sending the message. Make sure you add four spaces before adding the section.
 4. The next section to this is the `Required_Permission:` section. Players need this permission to activate the bot. Without it, the bot will just respond with the `No_Permission_Message:` and wont execute the command. 
 5. The final section to this is the `Executed_Command:` section. Here you can have the bot execute any command you want it to. The command executes though console, so make sure the command can be executed in console before you add it. If you have a required permission, and the player sending the message doesn't have it, the bot wont execute the command towards that player. You do not need a required permission for the bot to execute the command.
 
