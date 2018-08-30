@@ -17,6 +17,7 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 * Arguments surrounded with [] are optional.
 * Arguments such as <player<player>> must be replaced with a players name.
 * Arguments such as <message<message>> must be replaced with a message, the message can be as long as you want it to be.
+* Arguments such as <world<world>> must be replaced with one of your worlds name.
 * Arguments such as <word<word>> must be without spaces to be added to the list of swear words.
 * Arguments such as <command<command>> must be used without a "/" or the command wont be blacklisted.
 
@@ -30,6 +31,10 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | AntiSwear add <word<word>> | ChatManager.AntiSwear.Add | Blacklists a word so people cant type it in chat. |
 | AntiSwear remove <word<word>> | ChatManager.AntiSwear.Remove | Removes a word from the list of banned words. |
 | AntiSwear list | ChatManager.AntiSwear.List | Shows a list of all the blocked swear words. |
+| AutoBroadcast help | ChatManager.AutoBroadcast | Shows a list of commands for the auto broadcast feature. |
+| AutoBroadcast add <world<world>> <message<message>> | ChatManager.AutoBroadcast.Add | Add a new broadcast message to a specific world. |
+| AutoBroadcast create <world<world>> <message<message>> | ChatManager.AutoBroadcast.Create | Create a new world for auto broadcast messages to be sent in.
+| AutoBroadcast list <world<world>> | ChatManager.AutoBroadcast.List | Shows a list of all the broadcasted messages in a world. |
 | BannedCommands help | No Permission | Shows a list of commands for the banned comamnds feature. |
 | BannedCommands add <command<command>> | ChatManager.BannedCommands.Add | Adds a commands to the list of banned commands. |
 | BannedCommands remove <command<command>> | ChatManager.BannedCommands.Remove | Removes a command from the list of banned commands. |
@@ -75,6 +80,7 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | ChatManager.Format.Color | Players with this permission can use color codes in chat. |
 | ChatManager.Format.Italic | Players with this permission can use italic in chat. |
 | ChatManager.Format.Magic | Players with this permission can use magic in chat. |
+| ChatManager.SignColor | Players with this permission can use color codes on signs. |
 | ChatManager.Format.Strikethrough | Players with this permission can use strikethrough in chat. |
 | ChatManager.Format.Underline | Players with this permission can use underline in chat. |
 
