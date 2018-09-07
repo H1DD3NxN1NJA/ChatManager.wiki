@@ -26,7 +26,6 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | :----- | :----- | :----- |
 | ChatManager | No Permission | Main command for the plugin ChatManager that shows the author, and version of the plugin. |
 | ChatManager help | No Permission | Display the help page. |
-| ChatManager preview <<Title|ActionBar>> <<FirstJoin|Join>> | You can preview the titles and action bars you create in the file so you can see what they look like. |
 | ChatManager reload | ChatManager.Reload | Reloads all the configuration files. |
 | AntiSwear help | No Permission | Shows a list of commands for the anti-swear feature. |
 | AntiSwear add <word<word>> | ChatManager.AntiSwear.Add | Blacklists a word so people cant type it in chat. |
@@ -56,6 +55,7 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | Rules | ChatManager.Rules | Shows a list of the server rules. |
 | Socialspy | ChatManager.Socialspy | Spy on players and see what they message to other players. |
 | StaffChat [message] | ChatManager.StaffChat | Send private messages to all staff on the server. |
+| TogglePM | ChatManager.TogglePM | Blocks players from sending private messages to you. |
 | Warning <message<message>> | ChatManager.Warning | Send out a warning message to everyone on the server. |
 
 ## Bypass Permissions [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
@@ -81,9 +81,10 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | ChatManager.Format.Color | Players with this permission can use color codes in chat. |
 | ChatManager.Format.Italic | Players with this permission can use italic in chat. |
 | ChatManager.Format.Magic | Players with this permission can use magic in chat. |
-| ChatManager.SignColor | Players with this permission can use color codes on signs. |
 | ChatManager.Format.Strikethrough | Players with this permission can use strikethrough in chat. |
 | ChatManager.Format.Underline | Players with this permission can use underline in chat. |
+| ChatManager.Sign.Color | Players with this permission can use color codes on signs. |
+| ChatManager.Sign.Format | Players with this permission can use format codes on signs. |
 
 ## Notification Permissions [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
 | Permission | Description |
