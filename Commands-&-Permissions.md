@@ -66,12 +66,14 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | ChatManager.Bypass.AntiSwear | Bypass the anti swear checker so players can swear in chat. |
 | ChatManager.Bypass.BannedCommands | Bypass the banned commands checker so players can use blacklisted commands.|
 | ChatManager.Bypass.Caps | Bypass the anti-caps checker so players can use caps in chat. |
+| ChatManager.Bypass.ChatDelay | Bypass the chat delay so players can spam in chat. |
 | ChatManager.Bypass.ChatRadius | Bypass the chat radius checker so you can see what everyone is saying in chat. |
+| ChatManager.Bypass.ClearChat | Bypass the clear chat so players chat wont be cleared. |
+| ChatManager.Bypass.CommandDelay | Bypass the command delay so player can spam commands. |
 | ChatManager.Bypass.CommandSpy | Players with this permission cannot be spied on when they type commands. |
 | ChatManager.Bypass.Dupe.Chat | Players with this permission can repeat messages without being stopped. |
-| ChatManager.Bypass.Dupe.Commands | Players with this permission can repeat commands without being stopped. |
+| ChatManager.Bypass.Dupe.Command | Players with this permission can repeat commands without being stopped. |
 | ChatManager.Bypass.Grammar | Players with this permission can talk in chat without the grammar checker messing with their messages. |
-| ChatManager.Bypass.ClearChat | Players with this permission wont get their chat cleared, and will get notified when the chat is cleared. |
 | ChatManager.Bypass.MuteChat | Players with this permission can talk in chat when the chat is muted. |
 | ChatManager.Bypass.SocialSpy | Players with this permission cant be spied on with social spy. |
 
