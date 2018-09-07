@@ -26,6 +26,7 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | :----- | :----- | :----- |
 | ChatManager | No Permission | Main command for the plugin ChatManager that shows the author, and version of the plugin. |
 | ChatManager help | No Permission | Display the help page. |
+| ChatManager preview <<Title|ActionBar>> <<FirstJoin|Join>> | You can preview the titles and action bars you create in the file so you can see what they look like. |
 | ChatManager reload | ChatManager.Reload | Reloads all the configuration files. |
 | AntiSwear help | No Permission | Shows a list of commands for the anti-swear feature. |
 | AntiSwear add <word<word>> | ChatManager.AntiSwear.Add | Blacklists a word so people cant type it in chat. |
