@@ -1,0 +1,1 @@
+ChatManager © 2018
