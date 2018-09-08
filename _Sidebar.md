@@ -3,6 +3,7 @@
 
 **Basics**
 * Installation
+* [Requirements](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Requirements)
 * [Commands & Permissions](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
 
 **Understanding**
