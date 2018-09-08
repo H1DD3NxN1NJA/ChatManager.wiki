@@ -104,14 +104,14 @@ This is a list of all the available placeholders you can use in the chat format,
 {player} - Shows the players name.
 {displayname} - Shows the players displayname.
 {world} - Shows the world the player is currently in.
--- Requires Vault --
+-- Vault Placeholders - Requires Vault --
 {vault_prefix} - Shows the players prefix.
 {vault_suffix} - Shows the players suffix.
 {vault_rank} - Shows the players rank.
--- Requires Essentials --
+-- Essentials Placeholders - Requires Essentials --
 {ess_player_balance} - Shows the players balance.
 {ess_player_nickname} - Shows the players nickname.
--- Requires MassiveCore Factions --
+-- Factions Placeholders - Requires MassiveCore Factions --
 {factions_faction} - Shows the players faction name.
 {factions_role_prefix} - Shows the players role (-|+|*|**).
 {factions_role_name} - Shows the players role name (Member, Officer, Leader).
