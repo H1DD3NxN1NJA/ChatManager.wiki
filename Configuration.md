@@ -1,4 +1,4 @@
-** Folder Structure
+**Folder Structure
 
 * **Logs** - A folder containing five text files which logs everything that's going happening on your server.
 * **Advertisements.txt** - Every time someone advertises in chat, commands, or on signs, their message will be logged into this text file.
