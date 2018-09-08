@@ -99,15 +99,25 @@ You can add/ remove as many groups as you'd like, there is no limit!
 
 This is a list of all the available placeholders you can use in the chat format, not counting ones from PlaceholderAPI.
 ```
-{player} - Shows the players name.
-{display_name} - Shows the players display name.
-{world} - Shows the world the player is in.
 {message} - Shows the players message.
-{ess_player_balance} - Shows the players balance (REQUIRES ESSENTIALS).
-{ess_player_nickname} - Shows the players nickname (REQUIRES ESSENTIALS).
+{player} - Shows the players name.
+{displayname} - Shows the players displayname.
+{world} - Shows the world the player is currently in.
+-- Requires Vault --
 {vault_prefix} - Shows the players prefix.
 {vault_suffix} - Shows the players suffix.
 {vault_rank} - Shows the players rank.
-You can use 1000+ other placeholders from PlaceHolderAPI!
+-- Requires Essentials --
+{ess_player_balance} - Shows the players balance.
+{ess_player_nickname} - Shows the players nickname.
+-- Requires MassiveCore Factions
+{factions_faction} - Shows the players faction name.
+{factions_role_prefix} - Shows the players role (-|+|*|**).
+{factions_role_name} - Shows the players role name (Member, Officer, Leader).
+{factions_player_power} - Shows the players current power level.
+{factions_player_max_power} - Shows the players max power level.
+{factions_faction_power} - Show the factions current power level.
+{factions_faction_max_power} - Shows the factions max power level.
+You can use 1000+ other placeholders from PlaceholderAPI!
 ```
 If you wish to use PlaceholderAPI's placeholders, you can find them [here](https://www.spigotmc.org/wiki/placeholderapi-placeholders/).
