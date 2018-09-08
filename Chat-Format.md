@@ -99,6 +99,7 @@ You can add/ remove as many groups as you'd like, there is no limit!
 
 This is a list of all the available placeholders you can use in the chat format, not counting ones from PlaceholderAPI.
 ```
+-- Chat Manager's Placeholders --
 {message} - Shows the players message.
 {player} - Shows the players name.
 {displayname} - Shows the players displayname.
@@ -110,7 +111,7 @@ This is a list of all the available placeholders you can use in the chat format,
 -- Requires Essentials --
 {ess_player_balance} - Shows the players balance.
 {ess_player_nickname} - Shows the players nickname.
--- Requires MassiveCore Factions
+-- Requires MassiveCore Factions --
 {factions_faction} - Shows the players faction name.
 {factions_role_prefix} - Shows the players role (-|+|*|**).
 {factions_role_name} - Shows the players role name (Member, Officer, Leader).
