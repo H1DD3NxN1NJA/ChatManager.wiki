@@ -14,7 +14,7 @@
 * **Messages.yml** - You can edit the look of every message chat manager has in this one file.
 * **Rules.yml** - A list of server rules are in this file, you can add as many or as little rules as you like.
 
-If you want to view every configuration file and their contents [click here](https://github.com/H1DD3NxN1NJA/ChatManager/tree/master/Files)
+If you want to view every configuration file and their contents [click here](https://github.com/H1DD3NxN1NJA/ChatManager/tree/master/Files).
 
 ## Config.yml
 
