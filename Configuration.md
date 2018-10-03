@@ -245,6 +245,24 @@ Anti_Swear:
     Log_Swearing: true
 
 #=================================================================================================#
+# Prevent players from using special chat characters.
+#=================================================================================================#
+Anti_Unicode:
+  
+  #Block special characters in chat.
+  Enable: true
+    
+  #Should staff get notified when a player uses special characters in chat?
+  Notify_Staff: true
+    
+  #Should a command be executed when a player uses special characters in chat?
+  Execute_Command: false
+
+  #The command that is executed when a player uses special characters in chat.
+  #Set this section to Executed_Command: '' to disable
+  Executed_Command: kick {player} Please do not use special characters in chat.
+
+#=================================================================================================#
 # Prevent players from using certain commands.
 #=================================================================================================#
 Banned_Commands:
