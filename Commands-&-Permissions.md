@@ -55,6 +55,7 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | Rules | ChatManager.Rules | Shows a list of the server rules. |
 | Socialspy | ChatManager.Socialspy | Spy on players and see what they message to other players. |
 | StaffChat [message] | ChatManager.StaffChat | Send private messages to all staff on the server. |
+| Togglechat | ChatManager.ToggleChat | Blocks players from receiving any chat messages. |
 | TogglePM | ChatManager.TogglePM | Blocks players from sending private messages to you. |
 | Warning <message<message>> | ChatManager.Warning | Send out a warning message to everyone on the server. |
 
@@ -94,6 +95,7 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | :--------- | :---------- |
 | ChatManager.Notify.AntiAdvertising | Players with this permission will get notified in chat when a player advertises with their exact message. |
 | ChatManager.Notify.AntiSwear | Players with this permission will get notified in chat when a player swears with their exact message. |
+| ChatManager.Notify.AntiUnicode | Players with this permission will get notified in chat when a player uses special chat characters with their exact message. |
 | ChatManager.Notify.BannedCommands | Players with this permission will get notified in chat when a executes a banned command with their exact message. |
 
 ## Other Permissions [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
@@ -101,5 +103,6 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | :--------- | :---------- |
 | ChatManager.Bypass.All | Players with this permission can bypass every checker this plugin has. |
 | ChatManager.Commands.All | Players with this permission can execute every command the plugin has. |
+| ChatManager.Formats.All | Players with this permission can use all color codes and format codes in chat. |
 | ChatManager.Notify.All | Players with this permission gains access to every notification permission. |
 | ChatManager.* | Player with this permission gains access to everything chat manager has to offer. |
