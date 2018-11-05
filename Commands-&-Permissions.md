@@ -65,6 +65,7 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | ChatManager.Bypass.AntiAdvertising | Bypass the anti advertising check so players can advertise in chat. |
 | ChatManager.Bypass.AntiBot | Bypass the anti-bot checker so you can talk in chat and use commands without moving when you join the server. |
 | ChatManager.Bypass.AntiSwear | Bypass the anti swear checker so players can swear in chat. |
+| ChatManager.Bypass.AntiUnicode | Bypass the anti unicode checker so players can use special chat characters. |
 | ChatManager.Bypass.BannedCommands | Bypass the banned commands checker so players can use blacklisted commands.|
 | ChatManager.Bypass.Caps | Bypass the anti-caps checker so players can use caps in chat. |
 | ChatManager.Bypass.ChatDelay | Bypass the chat delay so players can spam in chat. |
