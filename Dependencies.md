@@ -11,9 +11,9 @@ For more information why you need vault and a permissions plugin please go on th
 
 **Soft Dependencies**
 1. [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
-2. [Essentials or EssentialsX] (https://www.spigotmc.org/resources/essentialsx.9089/)
-3. [SuperVanish] (https://www.spigotmc.org/resources/supervanish-be-invisible.1331/)
-4. [MassiveCore Factions] (https://www.spigotmc.org/resources/factions.1900/)
+2. [Essentials or EssentialsX](https://www.spigotmc.org/resources/essentialsx.9089/)
+3. [SuperVanish](https://www.spigotmc.org/resources/supervanish-be-invisible.1331/)
+4. [MassiveCore Factions](https://www.spigotmc.org/resources/factions.1900/)
 
 **Information**
 Chat Manager has some other dependencies that aren't required to use the plugin, but they are useful in their own ways to make using Chat Manager a lot easier to use. PlaceholderAPI is used for more placeholders in multiple supported messages such as MOTD, Join, Quit messages, and where its most useful, chat format. If you have PlaceholderAPI on your server you have access to thousands of extra placeholders to make life easier for some messages. Essentials and EssentialsX is used for extra placeholders for the chat format feature, as well as detecting if there are anyone online that is vanished so certain players cant send those vanished players a private message. That's also the reason that SuperVanish is used for, to see if anyone is vanished so they cannot receive private messages. Factions is only used for extra placeholders for the chat format feature, you can access those placeholders on the spigot page or in Chat Manager's config.
