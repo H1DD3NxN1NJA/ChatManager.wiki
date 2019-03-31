@@ -104,6 +104,8 @@ This is a list of all the available placeholders you can use in the chat format,
 {player} - Shows the players name.
 {displayname} - Shows the players displayname.
 {world} - Shows the world the player is currently in.
+-- DeluxeTags Placeholders - Requires DeluxeTags --
+{deluxetag_tag}
 -- Vault Placeholders - Requires Vault --
 {vault_prefix} - Shows the players prefix.
 {vault_suffix} - Shows the players suffix.
