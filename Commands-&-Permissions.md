@@ -27,7 +27,7 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | ChatManager | No Permission | Main command for the plugin ChatManager that shows the author, and version of the plugin. |
 | ChatManager help | No Permission | Display the help page. |
 | ChatManager reload | ChatManager.Reload | Reloads all the configuration files. |
-| AntiSwear help | No Permission | Shows a list of commands for the anti-swear feature. |
+| AntiSwear help | ChatManager.AntiSwear | Shows a list of commands for the anti-swear feature. |
 | AntiSwear add <word<word>> | ChatManager.AntiSwear.Add | Blacklists a word so people cant type it in chat. |
 | AntiSwear remove <word<word>> | ChatManager.AntiSwear.Remove | Removes a word from the list of banned words. |
 | AntiSwear list | ChatManager.AntiSwear.List | Shows a list of all the blocked swear words. |
@@ -35,7 +35,7 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | AutoBroadcast add <world<world>> <message<message>> | ChatManager.AutoBroadcast.Add | Add a new broadcast message to a specific world. |
 | AutoBroadcast create <world<world>> <message<message>> | ChatManager.AutoBroadcast.Create | Create a new world for auto broadcast messages to be sent in.
 | AutoBroadcast list <world<world>> | ChatManager.AutoBroadcast.List | Shows a list of all the broadcasted messages in a world. |
-| BannedCommands help | No Permission | Shows a list of commands for the banned comamnds feature. |
+| BannedCommands help | ChatManager.BannedCommands | Shows a list of commands for the banned comamnds feature. |
 | BannedCommands add <command<command>> | ChatManager.BannedCommands.Add | Adds a commands to the list of banned commands. |
 | BannedCommands remove <command<command>> | ChatManager.BannedCommands.Remove | Removes a command from the list of banned commands. |
 | BannedCommands list | ChatManager.BannedCommands.List | Shows a list of all the banned commands. |
@@ -45,13 +45,14 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | Colors | ChatManager.Colors | Shows a list of color codes. |
 | CommandSpy | ChatManager.CommandSpy | See what commands everyone types on the server. |
 | Formats | ChatManager.Formats | Shows a list of all the format codes. |
-| Message <player<player>> <message<message>> | ChatManager.PrivateMessage | Sends a private message to the specified player. |
+| Message <player<player>> <message<message>> | ChatManager.Message | Sends a private message to the specified player. |
+| Message <self<self>> <message<message>> | ChatManager.Privatemessage.Self | Sends a private message to yourself. |
 | MuteChat | ChatManager.MuteChat | Mutes the server chat preventing players from talking in chat. |
 | MOTD | No Permission | Shows the servers message of the day. |
 | Perworldchat bypass | ChatManager.PerWorldChat.Bypass | Allow players to see what you type in chat in every world. |
 | Ping | ChatManager.Ping | Shows your current ping. |
 | Ping [player] | ChatManager.Ping.Others | Shows other players current ping. | 
-| Reply <message<message>> | ChatManager.PrivateMessage | Quickly reply to the last player to message you. |
+| Reply <message<message>> | ChatManager.Reply | Quickly reply to the last player to message you. |
 | Rules | ChatManager.Rules | Shows a list of the server rules. |
 | Socialspy | ChatManager.Socialspy | Spy on players and see what they message to other players. |
 | StaffChat [message] | ChatManager.StaffChat | Send private messages to all staff on the server. |
@@ -76,8 +77,10 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | ChatManager.Bypass.Dupe.Chat | Players with this permission can repeat messages without being stopped. |
 | ChatManager.Bypass.Dupe.Command | Players with this permission can repeat commands without being stopped. |
 | ChatManager.Bypass.Grammar | Players with this permission can talk in chat without the grammar checker messing with their messages. |
+| ChatManager.Bypass.Ignored | This permission will allow players to send private messages to players that are ignoring them. |
 | ChatManager.Bypass.MuteChat | Players with this permission can talk in chat when the chat is muted. |
 | ChatManager.Bypass.SocialSpy | Players with this permission cant be spied on with social spy. |
+| ChatManager.Bypass.Vanish | This permission will allow players to send private messages to players that are in vanish. |
 
 ## Chat Color and Format Permissions [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
 | Permission | Description |
