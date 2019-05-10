@@ -80,6 +80,7 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | ChatManager.Bypass.Ignored | This permission will allow players to send private messages to players that are ignoring them. |
 | ChatManager.Bypass.MuteChat | Players with this permission can talk in chat when the chat is muted. |
 | ChatManager.Bypass.SocialSpy | Players with this permission cant be spied on with social spy. |
+| ChatManager.Bypass.TogglePm | Players with this permission can send private messages to players that has pm's disabled|
 | ChatManager.Bypass.Vanish | This permission will allow players to send private messages to players that are in vanish. |
 
 ## Chat Color and Format Permissions [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
