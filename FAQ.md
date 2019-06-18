@@ -19,6 +19,7 @@ You cannot disable the commands in chat manager. This a highly asked question, e
 ### What are the available placeholders?
 Chat Manager has a lot of placeholders built into the plugin. If you wish to use more placeholders every message has PlaceholderAPI support, so there are thousands of available placeholders.
 Available built in Placeholders:
+```
 -- Chat Manager's Placeholders --
 {message} - Shows the players message.
 {player} - Shows the players name.
@@ -41,4 +42,5 @@ Available built in Placeholders:
 {factions_player_max_power} - Shows the players max power level.
 {factions_faction_power} - Show the factions current power level.
 {factions_faction_max_power} - Shows the factions max power level.
+```
 Most of these placeholders can be used on the Chat Format, Join/Quit/First Join messages, MOTD, and Auto Broadcast.
