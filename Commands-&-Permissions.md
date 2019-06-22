@@ -46,7 +46,7 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | CommandSpy | ChatManager.CommandSpy | See what commands everyone types on the server. |
 | Formats | ChatManager.Formats | Shows a list of all the format codes. |
 | Message <player<player>> <message<message>> | ChatManager.Message | Sends a private message to the specified player. |
-| Message <self<self>> <message<message>> | ChatManager.Privatemessage.Self | Sends a private message to yourself. |
+| Message <self<self>> <message<message>> | ChatManager.Message.Self | Sends a private message to yourself. |
 | MuteChat | ChatManager.MuteChat | Mutes the server chat preventing players from talking in chat. |
 | MOTD | No Permission | Shows the servers message of the day. |
 | Perworldchat bypass | ChatManager.PerWorldChat.Bypass | Allow players to see what you type in chat in every world. |
