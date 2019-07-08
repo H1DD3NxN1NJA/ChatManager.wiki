@@ -1,5 +1,5 @@
 ## Sections
-* Understanding Chat Radius
+* [Understanding Chat Radius](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Radius#understanding-chat-radius-top)
 * How to use Chat Radius
 * Understanding Chat Radius Spy
 * Last Words
