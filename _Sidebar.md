@@ -11,3 +11,4 @@
 **Understanding**
 * [Chat Bot](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Bot)
 * [Chat Format](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Format)
+* [Chat Radius](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Radius)
