@@ -45,6 +45,7 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | ChatRadius Local | ChatManager.ChatRadius.Local | Enables local chat. |
 | ChatRadius Global | ChatManager.ChatRadius.Global | Enables global chat. |
 | ChatRadius World | ChatManager.ChatRadius.World | Enables world chat. |
+| ChatRadius Spy | ChatManager.ChatRadius.Spy | Enables spy chat. Players will be able to see messages in all channels. |
 | ClearChat | ChatManager.ClearChat | Clears chat for everyone on the server. |
 | Colors | ChatManager.Colors | Shows a list of color codes. |
 | CommandSpy | ChatManager.CommandSpy | See what commands everyone types on the server. |
@@ -52,6 +53,7 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | Message <player<player>> <message<message>> | ChatManager.Message | Sends a private message to the specified player. |
 | Message <self<self>> <message<message>> | ChatManager.Message.Self | Sends a private message to yourself. |
 | MuteChat | ChatManager.MuteChat | Mutes the server chat preventing players from talking in chat. |
+| MuteChat -s | ChatManager.MuteChat.Silent | Mutes the server chat silently preventing players from talking in chat. |
 | MOTD | No Permission | Shows the servers message of the day. |
 | Perworldchat bypass | ChatManager.PerWorldChat.Bypass | Allow players to see what you type in chat in every world. |
 | Ping | ChatManager.Ping | Shows your current ping. |
