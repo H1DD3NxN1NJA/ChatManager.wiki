@@ -41,6 +41,10 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | BannedCommands list | ChatManager.BannedCommands.List | Shows a list of all the banned commands. |
 | Announcement <message<message>> | ChatManager.Announcement | Sends an announcement message to the entire server. |
 | Broadcast <message<message>> | ChatManager.Broadcast | Broadcast a message to the entire server. |
+| ChatRadius | ChatManager.ChatRadius | Shows a list of commands for chat radius. |
+| ChatRadius Local | ChatManager.ChatRadius.Local | Enables local chat. |
+| ChatRadius Global | ChatManager.ChatRadius.Global | Enables global chat. |
+| ChatRadius World | ChatManager.ChatRadius.World | Enables world chat. |
 | ClearChat | ChatManager.ClearChat | Clears chat for everyone on the server. |
 | Colors | ChatManager.Colors | Shows a list of color codes. |
 | CommandSpy | ChatManager.CommandSpy | See what commands everyone types on the server. |
@@ -107,6 +111,7 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | Permission | Description |
 | :--------- | :---------- |
 | ChatManager.Bypass.All | Players with this permission can bypass every checker this plugin has. |
+| ChatManager.ChatRadius.All | Players with this permission will access all chat radius channels. |
 | ChatManager.Commands.All | Players with this permission can execute every command the plugin has. |
 | ChatManager.Formats.All | Players with this permission can use all color codes and format codes in chat. |
 | ChatManager.Global.ChatRadius | Players with this permission can talk to everyone on the server while chat radius is enabled. Message must start with an !. |
