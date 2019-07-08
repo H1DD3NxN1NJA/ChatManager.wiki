@@ -5,7 +5,8 @@
 * [Last Words](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Radius#last-words-top)
 
 ## Understanding Chat Radius [(TOP)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Radius)
-Please note, I am currently working on recoding chat radius, this page will only work for the updated version of chat radius and not the current one. Once Chat Manager 3.5.0 is released this page will be useful.
+Disclaimer, I am currently working on recoding chat radius, this page will only work for the updated version of chat radius and not the current one. Once Chat Manager 3.5.0 is released this page will be useful.
+
 Chat radius has three chat channels that players are allowed to talk to each other in, local chat, global chat, and world chat. Local chat only allows players to talk to one and another if they are in range. The range in which they can talk to each other can be configured in the config. The default range is set to 250 blocks, if someone is just .1 blocks further from another player they wont be able to communicate with each other. Global chat allows players to talk to everyone on the server at once. World chat only allows players to talk to one and another if they are in the same world. All chat channels can be seen by everyone if they meet the requirements, players will be able to see global chat and world chat with only the limitations to world chat. Each chat channel has its own permission so its up to you on which players can talk in which channel. There is an option in the config that allows you to choose which channel players join automatically when they join the server, this can help you do whatever you want to do with the feature.
 
 ## How to use Chat Radius [(TOP)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Radius)
