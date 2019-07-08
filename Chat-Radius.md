@@ -1,0 +1,2 @@
+## Chat Radius
+Please note, I am currently working on recoding chat radius, this page will only work for the updated version of chat radius and not the current one. Once Chat Manager 3.5.0 is released this page will be useful.
