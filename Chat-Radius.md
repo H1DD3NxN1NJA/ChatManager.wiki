@@ -2,7 +2,7 @@
 * [Understanding Chat Radius](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Radius#understanding-chat-radius-top)
 * [How to use Chat Radius](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Radius#how-to-use-chat-radius-top)
 * [Understanding Chat Radius Spy](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Radius#understanding-chat-radius-spy-top)
-* Last Words
+* [Last Words](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Radius#last-words-top)
 
 ## Understanding Chat Radius [(TOP)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Radius)
 Please note, I am currently working on recoding chat radius, this page will only work for the updated version of chat radius and not the current one. Once Chat Manager 3.5.0 is released this page will be useful.
