@@ -1,0 +1,25 @@
+These are all the available placeholders Chat Manager has build into the plugin. These placeholders can be used for the chat format, auto broadcast, first join, join, quit messages, actionbar, title messages, motd, private message, and more sections.
+
+Available Placeholders:
+* {player} - Shows the players name.
+* {displayname} - Shows the players display name.
+* {display_name} - Shows the players display name.
+* {world} - Shows the current world the player is in.
+* {online} - Shows the total amount of players that are online.
+* {server_name} - Shows the server name, can be configured in the config.
+Vault Placeholders:
+* {vault_prefix} - Shows the players group prefix that's from your permissions plugin.
+* {vault_suffix} - Shows the players group suffix that's from your permissions plugin.
+Essentials Placeholders:
+* {ess_player_balance} - Shows the players available balance.
+* {ess_player_nickname} - Shows the players nickname.
+Deluxe Tags Placeholders:
+* {deluxetag_tag} - Shows the players current tag from deluxe tags.
+MCore Faction Placeholders:
+* {factions_faction} - Shows the players current faction name.
+* {factions_role_prefix} - Shows the players faction role prefix.
+* {factions_role_name} - Shows the players faction role name.
+* {factions_player_power} - Shows the players power.
+* {factions_player_max_power} - Shows the players max power.
+* {factions_faction_power} - Shows the factions current power.
+* {factions_faction_power} - Shows the factions max power.
