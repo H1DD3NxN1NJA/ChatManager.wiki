@@ -7,15 +7,19 @@ Available Placeholders:
 * {world} - Shows the current world the player is in.
 * {online} - Shows the total amount of players that are online.
 * {server_name} - Shows the server name, can be configured in the config.
+
 Vault Placeholders:
 * {vault_prefix} - Shows the players group prefix that's from your permissions plugin.
 * {vault_suffix} - Shows the players group suffix that's from your permissions plugin.
+
 Essentials Placeholders:
 * {ess_player_balance} - Shows the players available balance.
 * {ess_player_nickname} - Shows the players nickname.
+
 Deluxe Tags Placeholders:
 * {deluxetag_tag} - Shows the players current tag from deluxe tags.
-MCore Faction Placeholders:
+
+MCore Factions Placeholders:
 * {factions_faction} - Shows the players current faction name.
 * {factions_role_prefix} - Shows the players faction role prefix.
 * {factions_role_name} - Shows the players faction role name.
