@@ -6,6 +6,7 @@
 * [Dependencies](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Dependencies)
 * [Configuration](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Configuration)
 * [Commands & Permissions](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
+* [Placeholders](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Placeholders)
 * [FAQ](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/FAQ)
 
 **Understanding**
