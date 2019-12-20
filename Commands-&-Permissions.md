@@ -50,6 +50,7 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | Colors | ChatManager.Colors | Shows a list of color codes. |
 | CommandSpy | ChatManager.CommandSpy | See what commands everyone types on the server. |
 | Formats | ChatManager.Formats | Shows a list of all the format codes. |
+| List | ChatManager.Lists.Players | Shows a list of all the players that are currently online. |
 | Message <player<player>> <message<message>> | ChatManager.Message | Sends a private message to the specified player. |
 | Message <self<self>> <message<message>> | ChatManager.Message.Self | Sends a private message to yourself. |
 | MuteChat | ChatManager.MuteChat | Mutes the server chat preventing players from talking in chat. |
@@ -61,6 +62,7 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | Reply <message<message>> | ChatManager.Reply | Quickly reply to the last player to message you. |
 | Rules | ChatManager.Rules | Shows a list of the server rules. |
 | Socialspy | ChatManager.Socialspy | Spy on players and see what they message to other players. |
+| Staff | ChatManager.Lists.Staff | Shows a list of all the staff members that are currently online. |
 | StaffChat [message] | ChatManager.StaffChat | Send private messages to all staff on the server. |
 | Togglechat | ChatManager.ToggleChat | Blocks players from receiving any chat messages. |
 | TogglePM | ChatManager.TogglePM | Blocks players from sending private messages to you. |
@@ -118,4 +120,5 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | ChatManager.Formats.All | Players with this permission can use all color codes and format codes in chat. |
 | ChatManager.Global.ChatRadius | Players with this permission can talk to everyone on the server while chat radius is enabled. Message must start with an !. |
 | ChatManager.Notify.All | Players with this permission gains access to every notification permission. |
+| ChatManager.Staff | Players with this permission will be shown in the staff list. |
 | ChatManager.* | Player with this permission gains access to everything chat manager has to offer. |
