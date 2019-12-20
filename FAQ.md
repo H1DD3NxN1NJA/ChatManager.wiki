@@ -23,7 +23,7 @@ You can view all the available placeholders here: [https://github.com/H1DD3NxN1N
 ### Why can players use color codes in chat?
 If players are able to use color codes in chat and don't have the correct permissions to use color codes its cause of DeluxeTags. For some reason it is interfering with it, but there is a easy fix. In DeluxeTags config.yml, make the current changes to the config and everything should work just fine.
 
-force_tags: false
-deluxe_chat: true
-format_chat:
+force_tags: false\n
+deluxe_chat: true\n
+format_chat:\n
   enabled: true
