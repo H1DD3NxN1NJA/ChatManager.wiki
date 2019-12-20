@@ -18,29 +18,11 @@ You cannot disable the commands in chat manager. This a highly asked question, e
 
 ### What are the available placeholders?
 Chat Manager has a lot of placeholders built into the plugin. If you wish to use more placeholders every message has PlaceholderAPI support, so there are thousands of available placeholders.
-Available built in Placeholders:
-```
--- Chat Manager's Placeholders --
-{message} - Shows the players message.
-{player} - Shows the players name.
-{displayname} - Shows the players displayname.
-{world} - Shows the world the player is currently in.
--- DeluxeTags Placeholders - Requires DeluxeTags --
-{deluxetag_tag}
--- Vault Placeholders - Requires Vault --
-{vault_prefix} - Shows the players prefix.
-{vault_suffix} - Shows the players suffix.
-{vault_rank} - Shows the players rank.
--- Essentials Placeholders - Requires Essentials --
-{ess_player_balance} - Shows the players balance.
-{ess_player_nickname} - Shows the players nickname.
--- Factions Placeholders - Requires MassiveCore Factions --
-{factions_faction} - Shows the players faction name.
-{factions_role_prefix} - Shows the players role (-|+|*|**).
-{factions_role_name} - Shows the players role name (Member, Officer, Leader).
-{factions_player_power} - Shows the players current power level.
-{factions_player_max_power} - Shows the players max power level.
-{factions_faction_power} - Show the factions current power level.
-{factions_faction_max_power} - Shows the factions max power level.
-```
-Most of these placeholders can be used on the Chat Format, Join/Quit/First Join messages, MOTD, and Auto Broadcast.
+You can view all the available placeholders here: [https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Placeholders](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Placeholders)
+
+### Why can players use color codes in chat?
+If players are able to use color codes in chat and don't have the correct permissions to use color codes its cause of DeluxeTags. For some reason it is interfering with it, but there is a easy fix. In DeluxeTags config.yml, make the current changes to the config and everything should work just fine.
+force_tags: false
+deluxe_chat: true
+format_chat:
+  enabled: true
