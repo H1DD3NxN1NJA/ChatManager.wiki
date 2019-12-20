@@ -6,6 +6,8 @@ Available Placeholders:
 * {display_name} - Shows the players display name.
 * {world} - Shows the current world the player is in.
 * {online} - Shows the total amount of players that are online.
+* {server_online} - Shows the total amount of players that are online.
+* {server_max_players} - Shows the max amount of players that can join a server.
 * {server_name} - Shows the server name, can be configured in the config.
 
 Vault Placeholders:
