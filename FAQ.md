@@ -14,7 +14,7 @@ There is a problem with private messages due to the JSON format. The issue is ca
 If private message isn't working at all, or incorrectly and sends something like "null:{message}" make sure the config is updated correctly, there has been changed to the private message section in the config, so if those changes are not placed it can result in a problem like that.
 
 ### Can I disable commands?
-You cannot disable the commands in chat manager. This a highly asked question, especially for the private message command, but you can't disable any of the commands. But there is a way to give commands from other plugins higher priority so they can be used instead of chat managers commands. [The commands.yml file](http://wiki.bukkit.org/Commands.yml) Read that wiki page on how to use it and it should help you out.
+You cannot disable the commands in chat manager. This a highly asked question, especially for the private message command, but you can't disable any of the commands. But there is a way to give commands from other plugins higher priority so they can be used instead of chat managers commands. [The commands.yml file](http://wiki.bukkit.org/Commands.yml). Read that wiki page on how to use it and it should help you out.
 
 ### What are the available placeholders?
 Chat Manager has a lot of placeholders built into the plugin. If you wish to use more placeholders every message has PlaceholderAPI support, so there are thousands of available placeholders.
