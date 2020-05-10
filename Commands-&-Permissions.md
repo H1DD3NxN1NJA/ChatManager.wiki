@@ -6,6 +6,7 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 * [Information](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions#information-top)
 * [Commands & Permissions](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions#commands--permissions-top)
 * [Bypass Permissions](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions#bypass-permissions-top)
+* [Silent Permissions](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions#silent-permissions-top)
 * [Chat Color and Format Permissions](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions#chat-color-and-format-permissions-top)
 * [Notification Permissions](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions#notification-permissions-top)
 * [Other Permissions](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions#other-permissions-top)
