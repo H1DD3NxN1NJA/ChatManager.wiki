@@ -27,6 +27,9 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | ChatManager | No Permission | Main command for the plugin ChatManager that shows the author, and version of the plugin. |
 | ChatManager help | No Permission | Display the help page. |
 | ChatManager reload | ChatManager.Reload | Reloads all the configuration files. |
+| ChatManager debug | ChatManager.Debug | Debug chat managers configuration files. |
+| chatmanager preview <title<title>> <firstjoin:join<firstjoin:join>> | chatmanager.preview.title | Preview title messages. |
+| chatmanager preview <actionbar<actionbar>> <firstjoin:join<firstjoin:join>> | chatmanager.preview.actionbar | Preview actionbar messages. |
 | AntiSwear help | ChatManager.AntiSwear | Shows a list of commands for the anti-swear feature. |
 | AntiSwear add <word<word>> | ChatManager.AntiSwear.Add | Blacklists a word so people cant type it in chat. |
 | AntiSwear remove <word<word>> | ChatManager.AntiSwear.Remove | Removes a word from the list of banned words. |
@@ -106,6 +109,7 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 ## Chat Color and Format Permissions [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
 | Permission | Description |
 | :--------- | :---------- |
+| ChatManager.Formats.All | Players with this permission can use all color codes and format codes in chat. |
 | ChatManager.Format.Bold | Players with this permission can use bold in chat. |
 | ChatManager.Format.Color | Players with this permission can use color codes in chat. |
 | ChatManager.Format.Italic | Players with this permission can use italic in chat. |
@@ -118,6 +122,7 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 ## Notification Permissions [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
 | Permission | Description |
 | :--------- | :---------- |
+| ChatManager.Notify.All | Players with this permission gains access to every notification permission. |
 | ChatManager.Notify.AntiAdvertising | Players with this permission will get notified in chat when a player advertises with their exact message. |
 | ChatManager.Notify.AntiSwear | Players with this permission will get notified in chat when a player swears with their exact message. |
 | ChatManager.Notify.AntiUnicode | Players with this permission will get notified in chat when a player uses special chat characters with their exact message. |
@@ -128,7 +133,5 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | :--------- | :---------- |
 | ChatManager.ChatRadius.All | Players with this permission will access all chat radius channels. |
 | ChatManager.Commands.All | Players with this permission can execute every command the plugin has. |
-| ChatManager.Formats.All | Players with this permission can use all color codes and format codes in chat. |
-| ChatManager.Notify.All | Players with this permission gains access to every notification permission. |
 | ChatManager.Staff | Players with this permission will be shown in the staff list. |
 | ChatManager.* | Player with this permission gains access to everything chat manager has to offer. |
