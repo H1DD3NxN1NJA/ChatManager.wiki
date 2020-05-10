@@ -71,6 +71,8 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 ## Bypass Permissions [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
 | Permission | Description |
 | :--------- | :---------- |
+| ChatManager.Bypass.All | Players with this permission can bypass every checker this plugin has. |
+| ChatManager.Bypass.AFK | Players with this permission can send private messages to players that are AFK. |
 | ChatManager.Bypass.AntiAdvertising | Bypass the anti advertising check so players can advertise in chat. |
 | ChatManager.Bypass.AntiBot | Bypass the anti-bot checker so you can talk in chat and use commands without moving when you join the server. |
 | ChatManager.Bypass.AntiSwear | Bypass the anti swear checker so players can swear in chat. |
@@ -80,6 +82,8 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | ChatManager.Bypass.ChatDelay | Bypass the chat delay so players can spam in chat. |
 | ChatManager.Bypass.ChatRadius | Bypass the chat radius checker so you can see what everyone is saying in chat. |
 | ChatManager.Bypass.ClearChat | Bypass the clear chat so players chat wont be cleared. |
+| ChatManager.Bypass.ClearChat.OnJoin | Players with this permission wont have their chat cleared when they join the server. |
+| ChatManager.Bypass.ColonCommands | Players with this permission can use colons in commands. |
 | ChatManager.Bypass.CommandDelay | Bypass the command delay so player can spam commands. |
 | ChatManager.Bypass.CommandSpy | Players with this permission cannot be spied on when they type commands. |
 | ChatManager.Bypass.Dupe.Chat | Players with this permission can repeat messages without being stopped. |
@@ -88,6 +92,7 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | ChatManager.Bypass.Ignored | This permission will allow players to send private messages to players that are ignoring them. |
 | ChatManager.Bypass.MuteChat | Players with this permission can talk in chat when the chat is muted. |
 | ChatManager.Bypass.SocialSpy | Players with this permission cant be spied on with social spy. |
+| ChatManager.Bypass.Spectator | Players with this permission can send private messages to players in spectator mode. |
 | ChatManager.Bypass.TogglePm | Players with this permission can send private messages to players that has pm's disabled|
 | ChatManager.Bypass.Vanish | This permission will allow players to send private messages to players that are in vanish. |
 
@@ -121,7 +126,6 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 ## Other Permissions [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
 | Permission | Description |
 | :--------- | :---------- |
-| ChatManager.Bypass.All | Players with this permission can bypass every checker this plugin has. |
 | ChatManager.ChatRadius.All | Players with this permission will access all chat radius channels. |
 | ChatManager.Commands.All | Players with this permission can execute every command the plugin has. |
 | ChatManager.Formats.All | Players with this permission can use all color codes and format codes in chat. |
