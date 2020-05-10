@@ -28,7 +28,7 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | ChatManager help | No Permission | Display the help page. |
 | ChatManager reload | ChatManager.Reload | Reloads all the configuration files. |
 | ChatManager debug | ChatManager.Debug | Debug chat managers configuration files. |
-| ChatManager preview <title<title>> <firstjoin:join<firstjoin:join>> | chatmanager.preview.title | Preview title messages. |
+| ChatManager preview \<title> <firstjoin:join<firstjoin:join>> | chatmanager.preview.title | Preview title messages. |
 | ChatManager preview <actionbar<actionbar>> <firstjoin:join<firstjoin:join>> | chatmanager.preview.actionbar | Preview actionbar messages. |
 | AntiSwear help | ChatManager.AntiSwear | Shows a list of commands for the anti-swear feature. |
 | AntiSwear add <word<word>> | ChatManager.AntiSwear.Add | Blacklists a word so people cant type it in chat. |
