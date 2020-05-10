@@ -91,6 +91,13 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | ChatManager.Bypass.TogglePm | Players with this permission can send private messages to players that has pm's disabled|
 | ChatManager.Bypass.Vanish | This permission will allow players to send private messages to players that are in vanish. |
 
+## Silent Permissions [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
+| Permission | Description |
+| :--------- | :---------- |
+| ChatManager.Silent.Join | Players with this permission can join the server silently. |
+| ChatManager.Silent.Quit | Players with this permission can quit the server silently. |
+| ChatManager.Silent.FirstJoin | Players with this permission can join the server for the first time silently . |
+
 ## Chat Color and Format Permissions [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
 | Permission | Description |
 | :--------- | :---------- |
@@ -118,7 +125,6 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | ChatManager.ChatRadius.All | Players with this permission will access all chat radius channels. |
 | ChatManager.Commands.All | Players with this permission can execute every command the plugin has. |
 | ChatManager.Formats.All | Players with this permission can use all color codes and format codes in chat. |
-| ChatManager.Global.ChatRadius | Players with this permission can talk to everyone on the server while chat radius is enabled. Message must start with an !. |
 | ChatManager.Notify.All | Players with this permission gains access to every notification permission. |
 | ChatManager.Staff | Players with this permission will be shown in the staff list. |
 | ChatManager.* | Player with this permission gains access to everything chat manager has to offer. |
