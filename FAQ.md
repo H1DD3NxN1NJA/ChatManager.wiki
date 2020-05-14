@@ -28,3 +28,9 @@ deluxe_chat: true
 format_chat:
   enabled: true
 ```
+
+### Why isn't clear chat working?
+If clear chat is sending you the sender a message stating chat has been cleared, it most likely has been cleared. Chat Manager has a bypass permission so players with said permission wont have their chat cleared on command. This is useful for staff so they don't lose evidence encase there was advertising or something like that on your server.
+
+### Why isn't chat bot working?
+This is a very common issue with chat manager. First please make sure that the grammar feature is disables since there is a bug with the plugin where the grammar feature prevents chat bot from working correctly for non opped players. If that doesn't work, and the chat bot works for opped player and not for non-opped players make sure they have the correct permission that's in the chatbot.yml file. Finally if that doesn't work and chat bot doesn't work for both opped and non-opped players then its a compatibility issue with another unknown plugin. There is a known issue where other plugins could prevent chat bot from working correctly, but as of right now we are unsure what those plugins are. We know this because players files have been tested on a server with little plugins and works fine. If anyone sees this and knows what causes it please let the developer H1DD3NxN1NJA know ASAP so he can fix the issue.
