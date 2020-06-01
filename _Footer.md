@@ -1,1 +1,1 @@
-ChatManager © 2018 - 2019
+ChatManager © 2018 - 2020
