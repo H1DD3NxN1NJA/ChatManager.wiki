@@ -29,3 +29,8 @@ MCore Factions Placeholders:
 * {factions_player_max_power} - Shows the players max power.
 * {factions_faction_power} - Shows the factions current power.
 * {factions_faction_power} - Shows the factions max power.
+
+ASkyBlock Placeholders:
+* {askyblock_island_name} - Shows the players island name.
+* {askyblock_island_level} - Shows the players island level.
+* {askyblock_island_count} - Shows how many players are a member on the island.
