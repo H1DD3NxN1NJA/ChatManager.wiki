@@ -117,5 +117,6 @@ As you can see, if you put your mind to it possibilities are endless, with this 
 
 ## Placeholders [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Format)
 
-If you like to see a list of all the available placeholders you can use for the chat format please go [here](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Placeholders)
+If you like to see a list of all the available placeholders you can use for the chat format please go [here](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Placeholders).
+
 If you wish to use PlaceholderAPI's placeholders, you can find them [here](https://www.spigotmc.org/wiki/placeholderapi-placeholders/).
