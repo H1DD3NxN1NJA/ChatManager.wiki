@@ -68,7 +68,10 @@ This is a default example how a group can look like while using the permissions 
       prefix: '&b[&6Owner&b] &b'
 ```
 This is a default example how a group can look like while using the permissions plugin LuckPerms.
-![here](https://imgur.com/a/h7SXgDl)
+https://imgur.com/a/h7SXgDl
+
+**Important Information when using LuckPerms**
+If you are using the permissions plugin LuckPerms please make sure all the group names are set to *lowercase* when adding the groups to the chat format! ALSO, make sure you do NOT add a displayname to the groups or they will not work with the chat format. To see and remove the displayname do /lp editor, click the link, click the group, and remove the permission looking node displayname.<name> and that will remove it.
 
 2. Now to create a new format group you just need to do is add this to the groups section to your config.
 
@@ -77,7 +80,7 @@ This is a default example how a group can look like while using the permissions 
       Format: "&b[&6Owner&b] &b{player} &9>> &e{message}"
 ```
 
-3. You need to first add the permissions group name in the file. `Owner:` Make sure you add four spaces then add the name. Make sure the name is exactly whats in the permissions file, its case sensitive.
+3. You need to first add the permissions group name in the file. `Owner:` Make sure you add four spaces then add the name. Make sure the name is exactly whats in the permissions file. *It is case sensitive*!
 
 4. Then you add `Format:` right under `Owner:`. Make sure you add six spaces before you add "Format:".
 
@@ -97,8 +100,6 @@ Groups:
     Owner:
       Format: "&b[&6Owner&b] &b{player} &9>> &e{message}"
 ```
-
-You can add/ remove as many groups as you'd like, there is no limit!
 
 ## Placeholders [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Format)
 
