@@ -7,7 +7,7 @@
 * [Configuration](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Configuration)
 * [Commands & Permissions](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
 * [Placeholders](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Placeholders)
-* [Hex Color Codes] (https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Hex-Color-Codes)
+* [Hex Color Codes](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Hex-Color-Codes)
 * [FAQ](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/FAQ)
 
 **Understanding**
