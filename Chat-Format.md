@@ -45,7 +45,7 @@ So lets say you only have a few permission groups in your chat format section, D
 # Creating a New Group [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Format)
 
 If you want to create a new chat format group please follow these steps.
-This is whats currently in your config by default.
+This is whats currently in your config by default. You can add as many or as little groups as you like and configure them to your liking. 
 ```
 Groups:
     Default: 
@@ -59,6 +59,7 @@ Groups:
 1. To create a new group you first need to create it in your permissions plugin.
 Lets create the group owner and add our permissions and prefix/ suffix to the group (You can add the permissions and prefix/ suffix after your done setting up the chat format is you want).
 
+This is a default example how a group can look like while using the permissions plugin PermissionsEx.
 ```  
   Owner:
     permissions:
@@ -66,6 +67,8 @@ Lets create the group owner and add our permissions and prefix/ suffix to the gr
     options:
       prefix: '&b[&6Owner&b] &b'
 ```
+This is a default example how a group can look like while using the permissions plugin LuckPerms.
+![](https://imgur.com/a/h7SXgDl)
 
 2. Now to create a new format group you just need to do is add this to the groups section to your config.
 
