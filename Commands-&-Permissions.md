@@ -95,10 +95,10 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | chatmanager.bypass.dupe.command | Players with this permission can repeat commands without being stopped. |
 | chatmanager.bypass.grammar | Players with this permission can talk in chat without the grammar checker messing with their messages. |
 | chatmanager.bypass.ignored | This permission will allow players to send private messages to players that are ignoring them. |
-| chatmanager.bypass.muteChat | Players with this permission can talk in chat when the chat is muted. |
-| chatmanager.bypass.socialSpy | Players with this permission cant be spied on with social spy. |
+| chatmanager.bypass.mutechat | Players with this permission can talk in chat when the chat is muted. |
+| chatmanager.bypass.socialspy | Players with this permission cant be spied on with social spy. |
 | chatmanager.bypass.spectator | Players with this permission can send private messages to players in spectator mode. |
-| chatmanager.bypass.togglePm | Players with this permission can send private messages to players that has pm's disabled|
+| chatmanager.bypass.togglepm | Players with this permission can send private messages to players that has pm's disabled|
 | chatmanager.bypass.vanish | This permission will allow players to send private messages to players that are in vanish. |
 
 ## Silent Permissions [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
