@@ -111,8 +111,9 @@ This is how I have the format in that picture formatted.
   Groups:
     owner:
       Format: "{radius} {deluxetag_tag} {vault_prefix}#ff00ff{player}{vault_suffix} #ff00ff» {message}"
-#Radius is used for the chat radius feature in chat manager
 ```
+
+As you can see, if you put your mind to it possibilities are endless, with this example you can see all the placeholders added to it and the support for hex codes (1.16+).
 
 ## Placeholders [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Format)
 
