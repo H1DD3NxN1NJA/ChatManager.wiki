@@ -8,6 +8,10 @@
 
 The chat bot feature is a simple little thing added to help servers owners with their server. When a player asks a question in chat, and that question is in the ChatBot.yml file, the bot will respond with an answer, but it can also execute commands to the player its responding to. You can also have a required permission, so if the player doesn't have the correct permission the bot wont do anything towards that player.
 
+**Important information regarding the chat bot**
+
+Make sure when players use the chat bot they don't add unnecessary punctuation marks (I.E. ?.,!). The chat bot may not pick it up if players use those when they aren't added to the question. Also make sure the grammar feature is disabled, due to it adding the punctuation marks at the end of a sentence problems can and will occur making the chat bot not work.
+
 ## Understanding Chat Bot [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Bot)
 
 This area should help you understand the chat bot feature as simple as possible.
