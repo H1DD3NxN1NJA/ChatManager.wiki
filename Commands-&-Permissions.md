@@ -91,8 +91,8 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | chatmanager.bypass.coloncommands | Players with this permission can use colons in commands. |
 | chatmanager.bypass.commanddelay | Bypass the command delay so player can spam commands. |
 | chatmanager.bypass.commandspy | Players with this permission cannot be spied on when they type commands. |
-| chatmanager.bypass.dupe.shat | Players with this permission can repeat messages without being stopped. |
-| chatmanager.bypass.dupe.sommand | Players with this permission can repeat commands without being stopped. |
+| chatmanager.bypass.dupe.chat | Players with this permission can repeat messages without being stopped. |
+| chatmanager.bypass.dupe.command | Players with this permission can repeat commands without being stopped. |
 | chatmanager.bypass.grammar | Players with this permission can talk in chat without the grammar checker messing with their messages. |
 | chatmanager.bypass.ignored | This permission will allow players to send private messages to players that are ignoring them. |
 | chatmanager.bypass.muteChat | Players with this permission can talk in chat when the chat is muted. |
