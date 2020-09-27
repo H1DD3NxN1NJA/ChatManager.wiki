@@ -67,7 +67,8 @@ This is a default example how a group can look like while using the permissions 
     options:
       prefix: '&b[&6Owner&b] &b'
 ```
-This is a default example how a group can look like while using the permissions plugin LuckPerms.
+These are default examples how two groups can look like while using the permissions plugin LuckPerms.
+
 https://imgur.com/a/h7SXgDl
 
 **Important Information when using LuckPerms**
@@ -100,6 +101,17 @@ Groups:
       Format: "&b[&6Moderator&b] &a[&b{world}&a] &b{player} &9> &e{message}"
     Owner:
       Format: "&b[&6Owner&b] &b{player} &9>> &e{message}"
+```
+
+You can go all out with the chat format, don't make it bland like the example, have fun with it and make it look something like this: https://imgur.com/a/KdWvhVg
+
+This is how I have the format in that picture formatted.
+
+```
+  Groups:
+    owner:
+      Format: "{radius} {deluxetag_tag} {vault_prefix}#ff00ff{player}{vault_suffix} #ff00ff» {message}"
+#Radius is used for the chat radius feature in chat manager
 ```
 
 ## Placeholders [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Format)
