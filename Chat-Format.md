@@ -99,30 +99,5 @@ You can add/ remove as many groups as you'd like, there is no limit!
 
 ## Placeholders [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Chat-Format)
 
-This is a list of all the available placeholders you can use in the chat format, not counting ones from PlaceholderAPI.
-```
--- Chat Manager's Placeholders --
-{message} - Shows the players message.
-{player} - Shows the players name.
-{displayname} - Shows the players displayname.
-{world} - Shows the world the player is currently in.
--- DeluxeTags Placeholders - Requires DeluxeTags --
-{deluxetag_tag}
--- Vault Placeholders - Requires Vault --
-{vault_prefix} - Shows the players prefix.
-{vault_suffix} - Shows the players suffix.
-{vault_rank} - Shows the players rank.
--- Essentials Placeholders - Requires Essentials --
-{ess_player_balance} - Shows the players balance.
-{ess_player_nickname} - Shows the players nickname.
--- Factions Placeholders - Requires MassiveCore Factions --
-{factions_faction} - Shows the players faction name.
-{factions_role_prefix} - Shows the players role (-|+|*|**).
-{factions_role_name} - Shows the players role name (Member, Officer, Leader).
-{factions_player_power} - Shows the players current power level.
-{factions_player_max_power} - Shows the players max power level.
-{factions_faction_power} - Show the factions current power level.
-{factions_faction_max_power} - Shows the factions max power level.
-You can use 1000+ other placeholders from PlaceholderAPI!
-```
+If you like to see a list of all the available placeholders you can use for the chat format please go [here](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Placeholders)
 If you wish to use PlaceholderAPI's placeholders, you can find them [here](https://www.spigotmc.org/wiki/placeholderapi-placeholders/).
