@@ -85,11 +85,6 @@ You can add as many Chat Bot sections as you like, there is no limit.
 
 This is a list of all the available placeholders you can use for the chat bot.
 
-```
-{player} - Shows the players name.
-{display_name} - Shows the players display name.
-{world} - Shows the world the player is in.
-You can use 1000+ other placeholders from PlaceHolderAPI!
-```
+If you like to see a list of all the available placeholders you can use for the chat bot please go [here](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Placeholders).
 
 If you wish to use PlaceholderAPI's placeholders, you can find them [here](https://www.spigotmc.org/wiki/placeholderapi-placeholders/).
