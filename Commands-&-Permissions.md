@@ -50,7 +50,7 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | ChatRadius Global | chatmanager.chatradius.global | Enables global chat. |
 | ChatRadius World | chatmanager.chatradius.world | Enables world chat. |
 | ChatRadius Spy | chatmanager.chatradius.spy | Enables spy chat. Players will be able to see messages in all channels. |
-| chatmanager.chatradius.all | Players with this permission will access all chat radius channels. |
+| | chatmanager.chatradius.all | Players with this permission will access all chat radius channels. |
 | ClearChat | chatmanager.clearchat | Clears chat for everyone on the server. |
 | Colors | chatmanager.colors | Shows a list of color codes. |
 | CommandSpy | chatmanager.commandspy | See what commands everyone types on the server. |
