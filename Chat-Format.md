@@ -68,7 +68,7 @@ This is a default example how a group can look like while using the permissions 
       prefix: '&b[&6Owner&b] &b'
 ```
 This is a default example how a group can look like while using the permissions plugin LuckPerms.
-![](https://imgur.com/a/h7SXgDl)
+![here](https://imgur.com/a/h7SXgDl)
 
 2. Now to create a new format group you just need to do is add this to the groups section to your config.
 
