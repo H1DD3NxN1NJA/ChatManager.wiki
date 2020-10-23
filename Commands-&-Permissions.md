@@ -69,7 +69,7 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 
 ## Chat Radius Commands and Permissions [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
 | Command | Permission | Description |
-| :----- | :----- | :----- |
+| :--------- | :----- | :----- |
 | ChatRadius | chatmanager.chatradius | Shows a list of commands for chat radius. |
 | ChatRadius Local | chatmanager.chatradius.local | Enables local chat. |
 | ChatRadius Global | chatmanager.chatradius.global | Enables global chat. |
