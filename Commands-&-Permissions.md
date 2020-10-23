@@ -22,7 +22,7 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 * Arguments such as <word<word>> must be without spaces to be added to the list of swear words.
 * Arguments such as <command<command>> must be used without a "/" or the command wont be blacklisted.
 
-## Commands & Permissions [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
+## Commands and Permissions [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
 | Command | Permission | Description |
 | :----- | :----- | :----- |
 | ChatManager | No Permission | Main command for the plugin ChatManager that shows the author, and version of the plugin. |
@@ -45,12 +45,6 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | BannedCommands list | chatmanager.bannedcommands.list | Shows a list of all the banned commands. |
 | Announcement <message<message>> | chatmanager.announcement | Sends an announcement message to the entire server. |
 | Broadcast <message<message>> | chatmanager.broadcast | Broadcast a message to the entire server. |
-| ChatRadius | chatmanager.chatradius | Shows a list of commands for chat radius. |
-| ChatRadius Local | chatmanager.chatradius.local | Enables local chat. |
-| ChatRadius Global | chatmanager.chatradius.global | Enables global chat. |
-| ChatRadius World | chatmanager.chatradius.world | Enables world chat. |
-| ChatRadius Spy | chatmanager.chatradius.spy | Enables spy chat. Players will be able to see messages in all channels. |
-| | chatmanager.chatradius.all | Players with this permission will access all chat radius channels. |
 | ClearChat | chatmanager.clearchat | Clears chat for everyone on the server. |
 | Colors | chatmanager.colors | Shows a list of color codes. |
 | CommandSpy | chatmanager.commandspy | See what commands everyone types on the server. |
@@ -72,6 +66,17 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | Togglechat | chatmanager.togglechat | Blocks players from receiving any chat messages. |
 | TogglePM | chatmanager.togglepm | Blocks players from sending private messages to you. |
 | Warning <message<message>> | chatmanager.warning | Send out a warning message to everyone on the server. |
+
+## Chat Radius Commands and Permissions [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
+| Command | Permission | Description |
+| :----- | :----- | :----- |
+| ChatRadius | chatmanager.chatradius | Shows a list of commands for chat radius. |
+| ChatRadius Local | chatmanager.chatradius.local | Enables local chat. |
+| ChatRadius Global | chatmanager.chatradius.global | Enables global chat. |
+| ChatRadius World | chatmanager.chatradius.world | Enables world chat. |
+| ChatRadius Spy | chatmanager.chatradius.spy | Enables spy chat. Players will be able to see messages in all channels. |
+| | chatmanager.chatradius.global.override | Permission to enable global chat with the override symbol. |
+| | chatmanager.chatradius.all | Players with this permission will access all chat radius channels. |
 
 ## Bypass Permissions [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
 | Permission | Description |
