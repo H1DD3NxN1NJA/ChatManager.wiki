@@ -81,7 +81,6 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 ## Bypass Permissions [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
 | Permission | Description |
 | :--------- | :---------- |
-| chatmanager.bypass.all | Players with this permission can bypass every checker this plugin has. |
 | chatmanager.bypass.afk | Players with this permission can send private messages to players that are AFK. |
 | chatmanager.bypass.antiadvertising | Bypass the anti advertising check so players can advertise in chat. |
 | chatmanager.bypass.antiBot | Bypass the anti-bot checker so you can talk in chat and use commands without moving when you join the server. |
@@ -116,7 +115,6 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 ## Chat Color and Format Permissions [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
 | Permission | Description |
 | :--------- | :---------- |
-| chatmanager.formats.all | Players with this permission can use all color codes and format codes in chat. |
 | chatmanager.format.bold | Players with this permission can use bold in chat. |
 | chatmanager.format.color | Players with this permission can use color codes in chat. |
 | chatmanager.format.italic | Players with this permission can use italic in chat. |
@@ -125,19 +123,21 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | chatmanager.format.underline | Players with this permission can use underline in chat. |
 | chatmanager.sign.color | Players with this permission can use color codes on signs. |
 | chatmanager.sign.format | Players with this permission can use format codes on signs. |
+| chatmanager.formats.all | Players with this permission can use all color codes and format codes in chat. |
 
 ## Notification Permissions [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
 | Permission | Description |
 | :--------- | :---------- |
-| chatmanager.notify.all | Players with this permission gains access to every notification permission. |
 | chatmanager.notify.antiadvertising | Players with this permission will get notified in chat when a player advertises with their exact message. |
 | chatmanager.notify.antiswear | Players with this permission will get notified in chat when a player swears with their exact message. |
 | chatmanager.notify.antiunicode | Players with this permission will get notified in chat when a player uses special chat characters with their exact message. |
 | chatmanager.notify.bannedcommands | Players with this permission will get notified in chat when a executes a banned command with their exact message. |
+| chatmanager.notify.all | Players with this permission gains access to every notification permission. |
 
 ## Other Permissions [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
 | Permission | Description |
 | :--------- | :---------- |
-| chatmanager.commands.all | Players with this permission can execute every command the plugin has. |
 | chatmanager.staff | Players with this permission will be shown in the staff list. |
-| chatmanager.* | Player with this permission gains access to everything chat manager has to offer. |
+| chatmanager.commands.all | Players with this permission can execute every command. |
+| chatmanager.bypass.all | Players with this permission can bypass every check. |
+| chatmanager.* | Player with this access to every command and permission.  |
