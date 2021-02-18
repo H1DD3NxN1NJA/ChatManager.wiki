@@ -83,10 +83,10 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | :--------- | :---------- |
 | chatmanager.bypass.afk | Players with this permission can send private messages to players that are AFK. |
 | chatmanager.bypass.antiadvertising | Bypass the anti advertising check so players can advertise in chat. |
-| chatmanager.bypass.antiBot | Bypass the anti-bot checker so you can talk in chat and use commands without moving when you join the server. |
-| chatmanager.bypass.antiSwear | Bypass the anti swear checker so players can swear in chat. |
-| chatmanager.bypass.antiUnicode | Bypass the anti unicode checker so players can use special chat characters. |
-| chatmanager.bypass.bannedCommands | Bypass the banned commands checker so players can use blacklisted commands.|
+| chatmanager.bypass.antibot | Bypass the anti-bot checker so you can talk in chat and use commands without moving when you join the server. |
+| chatmanager.bypass.antiswear | Bypass the anti swear checker so players can swear in chat. |
+| chatmanager.bypass.antiunicode | Bypass the anti unicode checker so players can use special chat characters. |
+| chatmanager.bypass.bannedcommands | Bypass the banned commands checker so players can use blacklisted commands.|
 | chatmanager.bypass.caps | Bypass the anti-caps checker so players can use caps in chat. |
 | chatmanager.bypass.chatdelay | Bypass the chat delay so players can spam in chat. |
 | chatmanager.bypass.chatradius | Bypass the chat radius checker so you can see what everyone is saying in chat. |
