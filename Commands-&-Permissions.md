@@ -137,7 +137,8 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 ## Other Permissions [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
 | Permission | Description |
 | :--------- | :---------- |
-| chatmanager.mention | Players with this permission will be allowed to send mention notifications to other players. Available in v3.7.0 |
+| chatmanager.mention | Players with this permission will be allowed to send mention notifications to other players.|
+| chatmanager.mention.everyone | Players with this permission can send mention notifications to everyone on the server.|
 | chatmanager.staff | Players with this permission will be shown in the staff list. |
 | chatmanager.commands.all | Players with this permission can execute every command. |
 | chatmanager.bypass.all | Players with this permission can bypass every check. |
