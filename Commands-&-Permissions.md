@@ -63,8 +63,9 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | Socialspy | chatmanager.socialspy | Spy on players and see what they message to other players. |
 | Staff | chatmanager.lists.staff | Shows a list of all the staff members that are currently online. |
 | StaffChat [message] | chatmanager.staffchat | Send private messages to all staff on the server. |
-| Togglechat | chatmanager.togglechat | Blocks players from receiving any chat messages. |
-| TogglePM | chatmanager.togglepm | Blocks players from sending private messages to you. |
+| Togglechat | chatmanager.toggle.chat | Blocks players from receiving any chat messages. |
+| Togglementions | chatmanager.toggle.mentions | Blocks players from receiving any mention notifications. |
+| TogglePM | chatmanager.toggle.pm | Blocks players from sending private messages to you. |
 | Warning <message<message>> | chatmanager.warning | Send out a warning message to everyone on the server. |
 
 ## Chat Radius Commands and Permissions [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
