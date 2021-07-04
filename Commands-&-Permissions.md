@@ -75,6 +75,8 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | ChatRadius World | chatmanager.chatradius.world | Enables world chat. |
 | ChatRadius Spy | chatmanager.chatradius.spy | Enables spy chat. Players will be able to see messages in all channels. |
 | | chatmanager.chatradius.global.override | Permission to enable global chat with the override symbol. |
+| | chatmanager.chatradius.local.override | Permission to enable local chat with the override symbol. |
+| | chatmanager.chatradius.world.override | Permission to enable world chat with the override symbol. |
 | | chatmanager.chatradius.all | Players with this permission will access all chat radius channels. |
 
 ## Bypass Permissions [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
@@ -103,13 +105,6 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | chatmanager.bypass.spectator | Players with this permission can send private messages to players in spectator mode. |
 | chatmanager.bypass.togglepm | Players with this permission can send private messages to players that has pm's disabled|
 | chatmanager.bypass.vanish | This permission will allow players to send private messages to players that are in vanish. |
-
-## Silent Permissions [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
-| Permission | Description |
-| :--------- | :---------- |
-| chatmanager.silent.join | Players with this permission can join the server silently. |
-| chatmanager.silent.quit | Players with this permission can quit the server silently. |
-| chatmanager.silent.firstjoin | Players with this permission can join the server for the first time silently . |
 
 ## Chat Color and Format Permissions [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
 | Permission | Description |
