@@ -29,8 +29,6 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 | ChatManager help | No Permission | Display the help page. |
 | ChatManager reload | chatmanager.reload | Reloads all the configuration files. |
 | ChatManager debug | chatmanager.debug | Debug chat managers configuration files. |
-| ChatManager preview \<title> \<firstjoin:join> | chatmanager.preview.title | Preview title messages. |
-| ChatManager preview \<actionbar> \<firstjoin:join> | chatmanager.preview.actionbar | Preview actionbar messages. |
 | AntiSwear help | chatmanager.antiswear | Shows a list of commands for the anti-swear feature. |
 | AntiSwear add <word<word>> | chatmanager.antiswear.add | Blacklists a word so people cant type it in chat. |
 | AntiSwear remove <word<word>> | chatmanager.antiswear.remove | Removes a word from the list of banned words. |
