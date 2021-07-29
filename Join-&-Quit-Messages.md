@@ -63,6 +63,18 @@ If for some reason Join Messages don't send at all, please do /chatmanager debug
 
 ## Understanding Quit Messages
 
+Quit Messages is the message players send when they quit the server. You can also set the sound that's played to all players on the server when a player quits your server.
 
+Quit Messages comes with a per group function that allows you to set specific quit messages per each group that quits the server. To set this up you add the group and message under the group messages section, looks something like this...
 
-## Understanding Group Messaging
+```
+Group_Messages:
+    
+      Default: "&b{player} &eleft the server"
+        
+      Donator: "&b{player} &eleft the server"
+        
+      Staff: "&b{player} &eleft the server"
+```
+
+To put the players in the group you'll have to give them the permission `chatmanager.quit.{group name}`. The group name is case sensitive and has to match exactly how its spelt in the group messages section.
