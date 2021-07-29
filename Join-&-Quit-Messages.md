@@ -6,7 +6,7 @@
 
 This section will help you better understand the concept and the how to use for Join and Quit messages. Chat Manager offers per group join and quit messages so you can have a separate message for each group. If you don't want to use them just add a message the Default_Format section and don't do anything else and players will only send and receive that message when players Join and Quit the server. Each section can be enabled/disabled and customized to your liking in any way.
 
-## Understanding First Join Messages
+## Understanding First Join Messages [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Join-&-Quit-Messages)
 
 First Join Messages is the first message players send when they join the server for the first time. This section offers the message, title message, and actionbar message. You can set a sound that players will receive when a player joins for the first time.
 
@@ -14,7 +14,7 @@ First Join Title Messages is the title the player will receive when they join th
 
 First Join Actionbar Message is the message players will receive just above their hot bar when they join the server for the first time.
 
-## Understanding Join Messages
+## Understanding Join Messages [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Join-&-Quit-Messages)
 
 Join Messages is the message players send when they join the server anytime after the first time they joined. This section also offers the message, title message, and actionbar message. You can also set the sound that's played to all players on the server when a player joins.
 
@@ -62,7 +62,7 @@ Join, Title, and Actionbar Messages all have a default message, this message wil
 
 If for some reason Join Messages don't send at all, please do /chatmanager debug config in console to see if you are missing any sections in the config. Missing sections can cause this feature not to work correctly.
 
-## Understanding Quit Messages
+## Understanding Quit Messages [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Join-&-Quit-Messages)
 
 Quit Messages is the message players send when they quit the server. You can also set the sound that's played to all players on the server when a player quits your server.
 
