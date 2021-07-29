@@ -1,6 +1,8 @@
 ## Sections
 
 * [Understanding First Join Messages](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Join-&-Quit-Messages#understanding-first-join-messages-top)
+* [Understanding Join Messages](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Join-&-Quit-Messages#understanding-join-messages-top)
+* [Understanding Quit Messages](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Join-&-Quit-Messages#understanding-quit-messages-top)
 
 ## Join & Quit Messages
 
