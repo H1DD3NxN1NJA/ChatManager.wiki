@@ -10,7 +10,7 @@ This section will help you better understand the concept and the how to use Join
 
 ## Understanding First Join Messages [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Join-&-Quit-Messages)
 
-First Join Messages is the first message players send when they join the server for the first time. This section offers the message, title message, and actionbar message. You can set a sound that players will receive when a player joins for the first time.
+First Join Messages is the first message players send when they join the server for the first time. This section offers the message, title message, and actionbar messages. You can also set a sound that players will receive when a player joins the server for the first time.
 
 First Join Title Messages is the title the player will receive when they join the server for the first time. In this section you can set the Header (Message on top), the Footer (Message on the bottom), as well as the time it will stay up for as in Fade In, Stay, Fade Out.
 
