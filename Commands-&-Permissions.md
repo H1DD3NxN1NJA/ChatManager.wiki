@@ -109,15 +109,33 @@ ChatManager has a lot of commands and permissions, so please read this page enti
 ## Chat Color and Format Permissions [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
 | Permission | Description |
 | :--------- | :---------- |
-| chatmanager.format.bold | Players with this permission can use bold in chat. |
-| chatmanager.format.color | Players with this permission can use color codes in chat. |
-| chatmanager.format.italic | Players with this permission can use italic in chat. |
-| chatmanager.format.magic | Players with this permission can use magic in chat. |
-| chatmanager.format.strikethrough | Players with this permission can use strikethrough in chat. |
-| chatmanager.format.underline | Players with this permission can use underline in chat. |
+| chatmanager.formats.all | Players with this permission can use all color codes and formats in chat. |
+| chatmanager.color.all | Players with this permission can all color codes in chat. |
+| chatmanager.format.all | Players with this permission can use format codes in chat. |
 | chatmanager.sign.color | Players with this permission can use color codes on signs. |
 | chatmanager.sign.format | Players with this permission can use format codes on signs. |
-| chatmanager.formats.all | Players with this permission can use all color codes and format codes in chat. |
+| chatmanager.color.a | Players with this permission can use the color code &a in chat. |
+| chatmanager.color.b | Players with this permission can use the color code &b in chat. |
+| chatmanager.color.c | Players with this permission can use the color code &c in chat. |
+| chatmanager.color.d | Players with this permission can use the color code &d in chat. |
+| chatmanager.color.e | Players with this permission can use the color code &e in chat. |
+| chatmanager.color.f | Players with this permission can use the color code &f in chat. |
+| chatmanager.color.0 | Players with this permission can use the color code &0 in chat. |
+| chatmanager.color.1 | Players with this permission can use the color code &1 in chat. |
+| chatmanager.color.2 | Players with this permission can use the color code &2 in chat. |
+| chatmanager.color.3 | Players with this permission can use the color code &3 in chat. |
+| chatmanager.color.4 | Players with this permission can use the color code &4 in chat. |
+| chatmanager.color.5 | Players with this permission can use the color code &5 in chat. |
+| chatmanager.color.6 | Players with this permission can use the color code &6 in chat. |
+| chatmanager.color.7 | Players with this permission can use the color code &7 in chat. |
+| chatmanager.color.8 | Players with this permission can use the color code &8 in chat. |
+| chatmanager.color.9 | Players with this permission can use the color code &9 in chat. |
+| chatmanager.format.k | Players with this permission can use the format code &k in chat. |
+| chatmanager.format.l | Players with this permission can use the format code &l in chat. |
+| chatmanager.format.m | Players with this permission can use the format code &m in chat. |
+| chatmanager.format.n | Players with this permission can use the format code &n in chat. |
+| chatmanager.format.o | Players with this permission can use the format code &o in chat. |
+| chatmanager.format.r | Players with this permission can use the format code &r in chat. |
 
 ## Notification Permissions [(top)](https://github.com/H1DD3NxN1NJA/ChatManager/wiki/Commands-&-Permissions)
 | Permission | Description |
